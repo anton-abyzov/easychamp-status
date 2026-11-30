@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "sim-http": {
+      "at": [
+        "2026-11-30T21:25:20.178Z"
+      ],
+      "runs": 1
+    },
+    "watch-http": {
+      "at": [
+        "2026-11-30T21:25:19.184Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-19T01:08:05.367Z",
@@ -354,6 +367,40 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-11-30T19:48:43.900Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-11-30T21:25:20.178Z",
+      "probe": "sim-http",
+      "component": "sim",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-11-30T21:24:42.293Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-11-30T21:25:19.184Z",
+      "probe": "watch-http",
+      "component": "watch",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-11-30T21:24:42.311Z"
       },
       "cluster": false,
       "runs": 1,

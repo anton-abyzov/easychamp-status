@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "suspects": {
+    "home-http": {
+      "at": [
+        "2026-11-30T21:31:54.452Z"
+      ],
+      "runs": 1
+    },
     "sim-http": {
       "at": [
         "2026-11-30T21:25:20.178Z"
@@ -401,6 +407,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-11-30T21:24:42.311Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-11-30T21:31:54.452Z",
+      "probe": "home-http",
+      "component": "home",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-11-30T21:30:43.714Z"
       },
       "cluster": false,
       "runs": 1,

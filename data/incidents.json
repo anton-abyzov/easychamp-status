@@ -2,6 +2,68 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "feed-external-sync-1796120521756",
+      "componentId": "feed-external-sync",
+      "title": "External league sync: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-01T10:22:01.756Z",
+      "updatedAt": "2026-12-01T10:22:01.756Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-01T10:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-external-sync-1796120521756-monitor-2026-12-01T10:22:01.756Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-01T10:22:01.756Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-01T10:20:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 177,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/177"
+      }
+    },
+    {
+      "id": "feed-results-1796120521756",
+      "componentId": "feed-results",
+      "title": "Match results & schedules: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-01T10:22:01.756Z",
+      "updatedAt": "2026-12-01T10:22:01.756Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-01T10:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-results-1796120521756-monitor-2026-12-01T10:22:01.756Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-01T10:22:01.756Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-01T10:20:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 178,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/178"
+      }
+    },
+    {
       "id": "scraper-pesmaster-1795327946781",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",

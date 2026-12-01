@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-01T10:22:01.756Z",
-      "updatedAt": "2026-12-01T10:51:20.900Z",
+      "updatedAt": "2026-12-01T11:03:01.944Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-01T10:00:00.000Z",
       "stage": "investigating",
@@ -25,6 +25,18 @@
             "observedAt": "2026-12-01T10:20:06.000Z",
             "confirmedStatus": "degraded"
           }
+        },
+        {
+          "id": "feed-external-sync-1796120521756-monitor-2026-12-01T11:03:01.944Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-01T11:03:01.944Z",
+          "message": "Latest evidence is unknown: Latest scheduled run is in progress. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "in_progress",
+            "observedAt": "2026-12-01T11:00:06.000Z"
+          }
         }
       ],
       "issue": {
@@ -39,10 +51,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-01T10:22:01.756Z",
-      "updatedAt": "2026-12-01T10:51:20.900Z",
+      "updatedAt": "2026-12-01T11:03:01.944Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-01T10:00:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-results-1796120521756-monitor-2026-12-01T10:22:01.756Z-investigating",
@@ -55,6 +67,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-01T10:20:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-results-1796120521756-monitor-2026-12-01T11:03:01.944Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-01T11:03:01.944Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-01T11:00:06.000Z"
           }
         }
       ],

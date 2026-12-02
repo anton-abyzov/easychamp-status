@@ -1,6 +1,25 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "coach-http": {
+      "at": [
+        "2026-12-02T17:43:43.367Z"
+      ],
+      "runs": 1
+    },
+    "watch-http": {
+      "at": [
+        "2026-12-02T17:43:33.337Z"
+      ],
+      "runs": 1
+    },
+    "signin-http": {
+      "at": [
+        "2026-12-02T17:43:33.845Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-19T01:08:05.367Z",
@@ -439,6 +458,57 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-02T16:02:44.072Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-02T17:43:43.367Z",
+      "probe": "coach-http",
+      "component": "coach",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-02T17:42:42.814Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-02T17:43:33.337Z",
+      "probe": "watch-http",
+      "component": "watch",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-02T17:42:44.098Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-02T17:43:33.845Z",
+      "probe": "signin-http",
+      "component": "signin",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-02T17:42:44.344Z"
       },
       "cluster": false,
       "runs": 1,

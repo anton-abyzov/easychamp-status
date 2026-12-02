@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "snap-http": {
+      "at": [
+        "2026-12-02T16:02:45.043Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-19T01:08:05.367Z",
@@ -422,6 +429,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-01T18:08:42.713Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-02T16:02:45.043Z",
+      "probe": "snap-http",
+      "component": "snap",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-02T16:02:44.072Z"
       },
       "cluster": false,
       "runs": 1,

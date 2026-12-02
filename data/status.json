@@ -1,77 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:01:39.578Z",
+  "generatedAt": "2026-12-02T20:07:01.049Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:04.836Z",
-      "edge": "CLT",
-      "responseMs": 206,
+      "observedAt": "2026-12-02T20:06:55.635Z",
+      "edge": "HEL",
+      "responseMs": 895,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:04.988Z",
-      "edge": "MSP",
-      "responseMs": 359,
+      "observedAt": "2026-12-02T20:06:56.392Z",
+      "edge": "HEL",
+      "responseMs": 1654,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:04.903Z",
-      "edge": "STL",
-      "responseMs": 272,
+      "observedAt": "2026-12-02T20:06:56.006Z",
+      "edge": "HEL",
+      "responseMs": 1265,
       "httpStatus": 200
     },
     "club-http": {
-      "status": "operational",
-      "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.409Z",
-      "edge": "MSP",
-      "responseMs": 422,
-      "httpStatus": 200
+      "status": "unknown",
+      "reasonCode": "probe_path_suspect",
+      "observedAt": "2026-12-02T20:06:56.900Z",
+      "suspectOf": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-02T20:06:44.376Z"
+      },
+      "cluster": false
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.359Z",
-      "edge": "MSP",
-      "responseMs": 523,
+      "observedAt": "2026-12-02T20:06:56.629Z",
+      "edge": "HEL",
+      "responseMs": 994,
       "httpStatus": 200
     },
     "snap-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.745Z",
-      "edge": "MSP",
-      "responseMs": 565,
+      "observedAt": "2026-12-02T20:06:57.357Z",
+      "edge": "HEL",
+      "responseMs": 728,
       "httpStatus": 200
     },
     "watch-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.180Z",
-      "edge": "CLT",
-      "responseMs": 277,
+      "observedAt": "2026-12-02T20:06:57.076Z",
+      "edge": "HEL",
+      "responseMs": 1070,
       "httpStatus": 200
     },
     "predictions-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.526Z",
-      "edge": "MSP",
-      "responseMs": 167,
+      "observedAt": "2026-12-02T20:06:57.719Z",
+      "edge": "HEL",
+      "responseMs": 751,
       "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.556Z",
-      "edge": "MSP",
-      "responseMs": 320,
+      "observedAt": "2026-12-02T20:06:57.826Z",
+      "edge": "HEL",
+      "responseMs": 925,
       "httpStatus": 200
     },
     "home-render": {
@@ -119,9 +126,9 @@
     "soccer-nationals-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:07.106Z",
-      "edge": "PHX",
-      "responseMs": 1697,
+      "observedAt": "2026-12-02T20:06:59.292Z",
+      "edge": "HEL",
+      "responseMs": 2216,
       "httpStatus": 200
     },
     "soccer-nationals-render": {
@@ -133,8 +140,8 @@
     "assistant-health": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T20:01:05.202Z",
-      "responseMs": 634,
+      "observedAt": "2026-12-02T20:06:42.769Z",
+      "responseMs": 2265,
       "httpStatus": 200
     },
     "edge-mia": {
@@ -152,14 +159,14 @@
     "edge-atl": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-02T19:58:00.000Z",
-      "windowStart": "2026-12-02T19:51:00.000Z",
-      "windowEnd": "2026-12-02T19:58:00.000Z",
-      "requests": 1195,
+      "observedAt": "2026-12-02T20:03:00.000Z",
+      "windowStart": "2026-12-02T19:58:00.000Z",
+      "windowEnd": "2026-12-02T20:03:00.000Z",
+      "requests": 162,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-02T19:58:00.000Z"
+      "measuredUntil": "2026-12-02T20:03:00.000Z"
     }
   },
   "freshness": {
@@ -884,7 +891,7 @@
         }
       },
       "bad": 0,
-      "good": 180,
+      "good": 0,
       "recent": [
         [
           "operational",
@@ -951,12 +958,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-02T20:01:05.556Z",
+          "observedAt": "2026-12-02T20:06:57.826Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 25,
+      "good": 26,
       "recent": [
         [
           "operational",
@@ -1067,12 +1074,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-02T20:01:05.526Z",
+          "observedAt": "2026-12-02T20:06:57.719Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2311,
+      "good": 2312,
       "recent": [
         [
           "operational",
@@ -1292,12 +1299,12 @@
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-02T20:01:05.202Z",
+          "observedAt": "2026-12-02T20:06:42.769Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2512,
+      "good": 2513,
       "recent": [
         [
           "operational",
@@ -1921,12 +1928,12 @@
     "access-atlanta": {
       "evidence": {
         "edge-atl": {
-          "observedAt": "2026-12-02T19:58:00.000Z",
+          "observedAt": "2026-12-02T20:03:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1446,
+      "good": 1447,
       "recent": [
         [
           "operational",

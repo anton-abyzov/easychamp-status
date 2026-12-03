@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-03T02:22:53.831Z",
-      "updatedAt": "2026-12-03T10:52:23.482Z",
+      "updatedAt": "2026-12-03T11:22:01.227Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-03T02:00:00.000Z",
       "stage": "investigating",
@@ -51,10 +51,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-03T02:22:53.831Z",
-      "updatedAt": "2026-12-03T11:04:37.358Z",
+      "updatedAt": "2026-12-03T11:22:01.227Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-03T02:00:00.000Z",
-      "stage": "monitoring",
+      "stage": "investigating",
       "updates": [
         {
           "id": "feed-results-1796264573831-monitor-2026-12-03T02:22:53.831Z-investigating",
@@ -279,6 +279,19 @@
             "status": "operational",
             "reasonCode": "verified",
             "observedAt": "2026-12-03T11:00:06.000Z"
+          }
+        },
+        {
+          "id": "feed-results-1796264573831-monitor-2026-12-03T11:22:01.227Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-03T11:22:01.227Z",
+          "message": "Fresh observations continue to confirm needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-03T11:20:06.000Z",
+            "confirmedStatus": "degraded"
           }
         }
       ],

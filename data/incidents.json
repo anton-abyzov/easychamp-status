@@ -8,10 +8,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-03T17:30:14.814Z",
-      "updatedAt": "2026-12-03T19:14:10.459Z",
+      "updatedAt": "2026-12-03T19:20:26.913Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-03T17:17:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-upsl-1796319014814-monitor-2026-12-03T17:30:14.814Z-investigating",
@@ -24,6 +24,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-03T17:30:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-upsl-1796319014814-monitor-2026-12-03T19:20:26.913Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-03T19:20:26.913Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-03T19:20:08.000Z"
           }
         }
       ],
@@ -39,10 +51,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-03T17:30:14.814Z",
-      "updatedAt": "2026-12-03T19:14:10.459Z",
+      "updatedAt": "2026-12-03T19:20:26.913Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-03T17:17:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-results-1796319014814-monitor-2026-12-03T17:30:14.814Z-investigating",
@@ -55,6 +67,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-03T17:30:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-results-1796319014814-monitor-2026-12-03T19:20:26.913Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-03T19:20:26.913Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-03T19:20:08.000Z"
           }
         }
       ],

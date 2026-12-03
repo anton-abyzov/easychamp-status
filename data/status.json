@@ -1,77 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:33:44.848Z",
+  "generatedAt": "2026-12-03T08:39:15.899Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.675Z",
-      "edge": "IAD",
-      "responseMs": 107,
+      "observedAt": "2026-12-03T08:39:04.749Z",
+      "edge": "DFW",
+      "responseMs": 167,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.761Z",
-      "edge": "IAD",
-      "responseMs": 194,
+      "observedAt": "2026-12-03T08:39:04.842Z",
+      "edge": "DFW",
+      "responseMs": 262,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.696Z",
-      "edge": "IAD",
-      "responseMs": 127,
+      "observedAt": "2026-12-03T08:39:04.923Z",
+      "edge": "DFW",
+      "responseMs": 341,
       "httpStatus": 200
     },
     "club-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.782Z",
-      "edge": "IAD",
-      "responseMs": 86,
+      "observedAt": "2026-12-03T08:39:05.119Z",
+      "edge": "DFW",
+      "responseMs": 276,
       "httpStatus": 200
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:16.015Z",
-      "edge": "IAD",
-      "responseMs": 340,
+      "observedAt": "2026-12-03T08:39:05.168Z",
+      "edge": "DFW",
+      "responseMs": 420,
       "httpStatus": 200
     },
     "snap-http": {
-      "status": "operational",
-      "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.841Z",
-      "edge": "IAD",
-      "responseMs": 80,
-      "httpStatus": 200
+      "status": "unknown",
+      "reasonCode": "probe_path_suspect",
+      "observedAt": "2026-12-03T08:39:15.073Z",
+      "suspectOf": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-03T08:38:42.664Z"
+      },
+      "cluster": false
     },
     "watch-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.991Z",
-      "edge": "IAD",
-      "responseMs": 308,
+      "observedAt": "2026-12-03T08:39:05.611Z",
+      "edge": "DFW",
+      "responseMs": 835,
       "httpStatus": 200
     },
     "predictions-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.845Z",
-      "edge": "IAD",
-      "responseMs": 18,
+      "observedAt": "2026-12-03T08:39:05.243Z",
+      "edge": "DFW",
+      "responseMs": 75,
       "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.827Z",
-      "edge": "IAD",
-      "responseMs": 45,
+      "observedAt": "2026-12-03T08:39:05.227Z",
+      "edge": "DFW",
+      "responseMs": 108,
       "httpStatus": 200
     },
     "home-render": {
@@ -119,9 +126,9 @@
     "soccer-nationals-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:16.231Z",
-      "edge": "IAD",
-      "responseMs": 390,
+      "observedAt": "2026-12-03T08:39:05.921Z",
+      "edge": "DFW",
+      "responseMs": 694,
       "httpStatus": 200
     },
     "soccer-nationals-render": {
@@ -133,21 +140,21 @@
     "assistant-health": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:33:15.671Z",
-      "responseMs": 152,
+      "observedAt": "2026-12-03T08:39:04.754Z",
+      "responseMs": 218,
       "httpStatus": 200
     },
     "edge-mia": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-03T08:29:00.000Z",
-      "windowStart": "2026-12-03T08:22:00.000Z",
-      "windowEnd": "2026-12-03T08:29:00.000Z",
-      "requests": 118,
+      "observedAt": "2026-12-03T08:36:00.000Z",
+      "windowStart": "2026-12-03T08:29:00.000Z",
+      "windowEnd": "2026-12-03T08:36:00.000Z",
+      "requests": 54,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-03T08:29:00.000Z"
+      "measuredUntil": "2026-12-03T08:36:00.000Z"
     },
     "edge-atl": {
       "status": "operational",
@@ -922,7 +929,7 @@
         }
       },
       "bad": 0,
-      "good": 98,
+      "good": 0,
       "recent": [
         [
           "operational",
@@ -951,12 +958,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-03T08:33:15.827Z",
+          "observedAt": "2026-12-03T08:39:05.227Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 165,
+      "good": 166,
       "recent": [
         [
           "operational",
@@ -1067,12 +1074,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-03T08:33:15.845Z",
+          "observedAt": "2026-12-03T08:39:05.243Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2451,
+      "good": 2452,
       "recent": [
         [
           "operational",
@@ -1292,12 +1299,12 @@
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-03T08:33:15.671Z",
+          "observedAt": "2026-12-03T08:39:04.754Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2651,
+      "good": 2652,
       "recent": [
         [
           "operational",
@@ -1894,12 +1901,12 @@
     "access-miami": {
       "evidence": {
         "edge-mia": {
-          "observedAt": "2026-12-03T08:29:00.000Z",
+          "observedAt": "2026-12-03T08:36:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 221,
+      "good": 222,
       "recent": [
         [
           "operational",

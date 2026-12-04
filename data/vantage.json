@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "club-http": {
+      "at": [
+        "2026-12-04T05:34:26.098Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-20T06:18:22.180Z",
@@ -456,6 +463,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-03T08:38:42.664Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T05:34:26.098Z",
+      "probe": "club-http",
+      "component": "club-sites",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T05:34:42.925Z"
       },
       "cluster": false,
       "runs": 1,

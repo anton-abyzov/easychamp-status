@@ -1,24 +1,44 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
-  "events": [
-    {
-      "at": "2026-11-20T06:18:22.180Z",
-      "probe": "soccer-nationals-http",
-      "component": "soccer-nationals",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-20T06:18:44.046Z"
-      },
-      "cluster": false,
-      "runs": 1,
-      "outcome": "suspect"
+  "suspects": {
+    "console-render": {
+      "at": [
+        "2026-12-04T06:18:56.311Z"
+      ],
+      "runs": 1
     },
+    "coach-render": {
+      "at": [
+        "2026-12-04T06:19:05.747Z"
+      ],
+      "runs": 1
+    },
+    "sim-render": {
+      "at": [
+        "2026-12-04T06:19:07.897Z"
+      ],
+      "runs": 1
+    },
+    "watch-render": {
+      "at": [
+        "2026-12-04T06:19:17.335Z"
+      ],
+      "runs": 1
+    },
+    "snap-render": {
+      "at": [
+        "2026-12-04T06:19:27.735Z"
+      ],
+      "runs": 1
+    },
+    "soccer-nationals-render": {
+      "at": [
+        "2026-12-04T06:19:29.889Z"
+      ],
+      "runs": 1
+    }
+  },
+  "events": [
     {
       "at": "2026-11-20T17:07:28.396Z",
       "probe": "watch-http",
@@ -475,6 +495,108 @@
         "observedAt": "2026-12-04T05:34:42.925Z"
       },
       "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:18:56.311Z",
+      "probe": "console-render",
+      "component": "console",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:42.297Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:19:05.747Z",
+      "probe": "coach-render",
+      "component": "coach",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:42.396Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:19:07.897Z",
+      "probe": "sim-render",
+      "component": "sim",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:42.889Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:19:17.335Z",
+      "probe": "watch-render",
+      "component": "watch",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:42.923Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:19:27.735Z",
+      "probe": "snap-render",
+      "component": "snap",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:42.884Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-04T06:19:29.889Z",
+      "probe": "soccer-nationals-render",
+      "component": "soccer-nationals",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-04T06:18:43.881Z"
+      },
+      "cluster": true,
       "runs": 1,
       "outcome": "suspect"
     }

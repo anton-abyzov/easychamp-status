@@ -3,40 +3,6 @@
   "suspects": {},
   "events": [
     {
-      "at": "2026-11-20T17:19:33.359Z",
-      "probe": "watch-http",
-      "component": "watch",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-20T17:18:43.226Z"
-      },
-      "cluster": false,
-      "runs": 2,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-11-20T17:19:34.450Z",
-      "probe": "soccer-nationals-http",
-      "component": "soccer-nationals",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-20T17:18:43.474Z"
-      },
-      "cluster": false,
-      "runs": 2,
-      "outcome": "suspect"
-    },
-    {
       "at": "2026-11-23T05:08:39.285Z",
       "probe": "soccer-nationals-http",
       "component": "soccer-nationals",

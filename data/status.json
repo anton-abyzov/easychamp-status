@@ -1,76 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:01:56.004Z",
+  "generatedAt": "2026-12-05T07:09:37.755Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:04.914Z",
+      "observedAt": "2026-12-05T07:09:36.112Z",
       "edge": "MSP",
-      "responseMs": 142,
+      "responseMs": 317,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:05.003Z",
+      "observedAt": "2026-12-05T07:09:36.001Z",
       "edge": "MSP",
-      "responseMs": 232,
+      "responseMs": 207,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:04.985Z",
+      "observedAt": "2026-12-05T07:09:35.976Z",
       "edge": "MSP",
-      "responseMs": 212,
+      "responseMs": 180,
       "httpStatus": 200
     },
     "club-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:05.146Z",
+      "observedAt": "2026-12-05T07:09:36.126Z",
       "edge": "MSP",
-      "responseMs": 143,
+      "responseMs": 125,
       "httpStatus": 200
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:05.294Z",
+      "observedAt": "2026-12-05T07:09:36.284Z",
       "edge": "MSP",
-      "responseMs": 380,
+      "responseMs": 342,
       "httpStatus": 200
     },
     "snap-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:05.427Z",
+      "observedAt": "2026-12-05T07:09:36.243Z",
       "edge": "MSP",
-      "responseMs": 281,
+      "responseMs": 131,
       "httpStatus": 200
     },
     "watch-http": {
-      "status": "degraded",
-      "reasonCode": "slow",
-      "observedAt": "2026-12-05T07:01:13.122Z",
+      "status": "operational",
+      "reasonCode": "ok",
+      "observedAt": "2026-12-05T07:09:36.803Z",
       "edge": "MSP",
-      "responseMs": 8137,
+      "responseMs": 827,
       "httpStatus": 200
     },
     "predictions-http": {
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "observedAt": "2026-12-05T07:01:10.948Z",
+      "status": "operational",
+      "reasonCode": "ok",
+      "observedAt": "2026-12-05T07:09:36.374Z",
       "edge": "MSP",
-      "httpStatus": 500
+      "responseMs": 180,
+      "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-05T07:01:05.482Z",
+      "observedAt": "2026-12-05T07:09:36.194Z",
       "edge": "MSP",
-      "responseMs": 188,
+      "responseMs": 68,
       "httpStatus": 200
     },
     "home-render": {
@@ -116,11 +117,12 @@
       "lcpMs": 424
     },
     "soccer-nationals-http": {
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "observedAt": "2026-12-05T07:01:15.682Z",
+      "status": "operational",
+      "reasonCode": "ok",
+      "observedAt": "2026-12-05T07:09:36.913Z",
       "edge": "MSP",
-      "httpStatus": 503
+      "responseMs": 670,
+      "httpStatus": 200
     },
     "soccer-nationals-render": {
       "status": "major_outage",
@@ -129,11 +131,10 @@
       "httpStatus": 503
     },
     "assistant-health": {
-      "status": "major_outage",
-      "reasonCode": "assistant_storage_unavailable",
-      "observedAt": "2026-12-05T07:01:10.261Z",
-      "edge": "MSP",
-      "responseMs": 5544,
+      "status": "operational",
+      "reasonCode": "ok",
+      "observedAt": "2026-12-05T07:09:35.916Z",
+      "responseMs": 169,
       "httpStatus": 200
     },
     "edge-mia": {
@@ -950,12 +951,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-05T07:01:05.482Z",
+          "observedAt": "2026-12-05T07:09:36.194Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 723,
+      "good": 724,
       "recent": [
         [
           "operational",
@@ -1066,12 +1067,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-05T07:01:10.948Z",
-          "status": "major_outage"
+          "observedAt": "2026-12-05T07:09:36.374Z",
+          "status": "operational"
         }
       },
-      "bad": 9,
-      "good": 0,
+      "bad": 0,
+      "good": 1,
       "recent": [
         [
           "major_outage",
@@ -1082,8 +1083,8 @@
           "http_error"
         ],
         [
-          "major_outage",
-          "http_error"
+          "operational",
+          "ok"
         ]
       ],
       "confirmedStatus": "major_outage",
@@ -1093,7 +1094,7 @@
         "confirmed": "major_outage",
         "reasonCode": "http_error",
         "since": "2026-12-05T06:23:50.000Z",
-        "failed": 4,
+        "failed": 3,
         "checked": 4
       }
     },
@@ -1284,19 +1285,19 @@
         "confirmed": "major_outage",
         "reasonCode": "http_error",
         "since": "2026-12-05T06:23:56.000Z",
-        "failed": 4,
+        "failed": 3,
         "checked": 4
       }
     },
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-05T07:01:10.261Z",
-          "status": "major_outage"
+          "observedAt": "2026-12-05T07:09:35.916Z",
+          "status": "operational"
         }
       },
-      "bad": 9,
-      "good": 0,
+      "bad": 0,
+      "good": 1,
       "recent": [
         [
           "major_outage",
@@ -1307,8 +1308,8 @@
           "assistant_storage_unavailable"
         ],
         [
-          "major_outage",
-          "assistant_storage_unavailable"
+          "operational",
+          "ok"
         ]
       ],
       "confirmedStatus": "major_outage",
@@ -1318,7 +1319,7 @@
         "confirmed": "major_outage",
         "reasonCode": "assistant_storage_unavailable",
         "since": "2026-12-05T06:23:40.000Z",
-        "failed": 4,
+        "failed": 3,
         "checked": 4
       }
     },

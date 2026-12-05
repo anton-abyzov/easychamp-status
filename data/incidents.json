@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:24:11.557Z",
-      "updatedAt": "2026-12-05T08:01:21.764Z",
+      "updatedAt": "2026-12-05T08:14:53.687Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T07:00:00.000Z",
       "stage": "investigating",
@@ -39,10 +39,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:24:11.557Z",
-      "updatedAt": "2026-12-05T08:01:21.764Z",
+      "updatedAt": "2026-12-05T08:14:53.687Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T07:00:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-external-sync-1796455451557-monitor-2026-12-05T07:24:11.557Z-investigating",
@@ -68,6 +68,18 @@
             "reasonCode": "in_progress",
             "observedAt": "2026-12-05T08:00:08.000Z"
           }
+        },
+        {
+          "id": "feed-external-sync-1796455451557-monitor-2026-12-05T08:14:53.687Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T08:14:53.687Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T08:10:05.000Z"
+          }
         }
       ],
       "issue": {
@@ -82,7 +94,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:01:56.004Z",
-      "updatedAt": "2026-12-05T08:01:21.764Z",
+      "updatedAt": "2026-12-05T08:14:53.687Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:40:00.000Z",
       "stage": "investigating",
@@ -113,7 +125,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T08:01:21.764Z",
+      "updatedAt": "2026-12-05T08:14:53.687Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:35:00.000Z",
       "stage": "investigating",
@@ -144,10 +156,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T08:01:21.764Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T08:14:53.687Z",
+      "resolvedAt": "2026-12-05T08:14:53.687Z",
       "deadlineAt": "2026-12-05T06:32:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-results-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
@@ -173,8 +185,25 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T08:00:08.000Z"
           }
+        },
+        {
+          "id": "feed-results-1796452857680-monitor-2026-12-05T08:14:53.687Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T08:14:53.687Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T08:10:05.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Match results & schedules: degraded service. First confirmed issue: 2026-12-05T06:40:57.680Z. Recovery confirmed by two fresh successful observations: 2026-12-05T08:14:53.687Z. Confirmed incident duration: 94 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T08:14:53.687Z"
+      },
       "issue": {
         "number": 191,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/191"

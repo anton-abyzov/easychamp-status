@@ -2,13 +2,75 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "player-ratings-import-1796455451557",
+      "componentId": "player-ratings-import",
+      "title": "Player ratings import: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T07:24:11.557Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T07:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "player-ratings-import-1796455451557-monitor-2026-12-05T07:24:11.557Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T07:20:09.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 199,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/199"
+      }
+    },
+    {
+      "id": "feed-external-sync-1796455451557",
+      "componentId": "feed-external-sync",
+      "title": "External league sync: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T07:24:11.557Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T07:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-external-sync-1796455451557-monitor-2026-12-05T07:24:11.557Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T07:20:09.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 200,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/200"
+      }
+    },
+    {
       "id": "feed-reconcile-nations-1796454116004",
       "componentId": "feed-reconcile-nations",
       "title": "Nations League reconciliation: degraded service",
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:01:56.004Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:40:00.000Z",
       "stage": "investigating",
@@ -39,10 +101,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:01:56.004Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:25:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-ucl-1796454116004-monitor-2026-12-05T07:01:56.004Z-investigating",
@@ -68,6 +130,18 @@
             "reasonCode": "in_progress",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-ucl-1796454116004-monitor-2026-12-05T07:24:11.557Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
       "issue": {
@@ -82,7 +156,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:35:00.000Z",
       "stage": "investigating",
@@ -107,59 +181,16 @@
       }
     },
     {
-      "id": "feed-nations-league-1796453719311",
-      "componentId": "feed-nations-league",
-      "title": "Nations League results: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-05T06:33:00.000Z",
-      "stage": "monitoring",
-      "updates": [
-        {
-          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:55:19.311Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-05T06:50:08.000Z",
-            "confirmedStatus": "degraded"
-          }
-        },
-        {
-          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T07:10:42.680Z-monitoring",
-          "stage": "monitoring",
-          "at": "2026-12-05T07:10:42.680Z",
-          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
-          "source": "monitor",
-          "evidence": {
-            "status": "operational",
-            "reasonCode": "verified",
-            "observedAt": "2026-12-05T07:10:08.000Z"
-          }
-        }
-      ],
-      "issue": {
-        "number": 193,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/193"
-      }
-    },
-    {
       "id": "feed-ligamx-apertura-1796453719311",
       "componentId": "feed-ligamx-apertura",
       "title": "Liga MX Apertura: degraded service",
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T07:01:56.004Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:29:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-ligamx-apertura-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
@@ -185,11 +216,246 @@
             "reasonCode": "in_progress",
             "observedAt": "2026-12-05T07:00:08.000Z"
           }
+        },
+        {
+          "id": "feed-ligamx-apertura-1796453719311-monitor-2026-12-05T07:24:11.557Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
       "issue": {
         "number": 194,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/194"
+      }
+    },
+    {
+      "id": "feed-mls-1796452857680",
+      "componentId": "feed-mls",
+      "title": "MLS results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:27:00.000Z",
+      "stage": "monitoring",
+      "updates": [
+        {
+          "id": "feed-mls-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:40:57.680Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:40:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-mls-1796452857680-monitor-2026-12-05T07:24:11.557Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
+        }
+      ],
+      "issue": {
+        "number": 188,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/188"
+      }
+    },
+    {
+      "id": "feed-results-1796452857680",
+      "componentId": "feed-results",
+      "title": "Match results & schedules: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:32:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-results-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:40:57.680Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:40:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 191,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/191"
+      }
+    },
+    {
+      "id": "assistant-1796452000820",
+      "componentId": "assistant",
+      "title": "AI assistant: availability issue",
+      "status": "major_outage",
+      "reasonCode": "assistant_storage_unavailable",
+      "openedAt": "2026-12-05T06:26:40.820Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "assistant-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:26:40.820Z",
+          "message": "Two fresh observations confirmed major outage: AI conversation storage unavailable.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "assistant_storage_unavailable",
+            "observedAt": "2026-12-05T06:25:57.157Z",
+            "confirmedStatus": "major_outage"
+          }
+        }
+      ],
+      "issue": {
+        "number": 183,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/183"
+      }
+    },
+    {
+      "id": "predictions-1796452000820",
+      "componentId": "predictions",
+      "title": "Predictions configuration: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-05T06:26:40.820Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "predictions-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:26:40.820Z",
+          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-05T06:25:57.645Z",
+            "confirmedStatus": "major_outage"
+          }
+        }
+      ],
+      "issue": {
+        "number": 184,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/184"
+      }
+    },
+    {
+      "id": "soccer-nationals-1796452000820",
+      "componentId": "soccer-nationals",
+      "title": "Soccer Nationals league site: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-05T06:26:40.820Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "soccer-nationals-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:26:40.820Z",
+          "message": "2 of the latest 4 availability checks failed: Unexpected HTTP response. Failures are intermittent; the issue stays open until six consecutive checks pass.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-05T06:26:40.820Z"
+          }
+        }
+      ],
+      "issue": {
+        "number": 185,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/185"
+      }
+    },
+    {
+      "id": "feed-nations-league-1796453719311",
+      "componentId": "feed-nations-league",
+      "title": "Nations League results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
+      "deadlineAt": "2026-12-05T06:33:00.000Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T07:10:42.680Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T07:10:42.680Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:10:08.000Z"
+          }
+        },
+        {
+          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Nations League results: degraded service. First confirmed issue: 2026-12-05T06:55:19.311Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 29 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
+      "issue": {
+        "number": 193,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/193"
       }
     },
     {
@@ -199,10 +465,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
       "deadlineAt": "2026-12-05T06:30:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-spain-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
@@ -240,8 +506,25 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-spain-1796453719311-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Spain results: degraded service. First confirmed issue: 2026-12-05T06:55:19.311Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 29 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
       "issue": {
         "number": 195,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/195"
@@ -254,10 +537,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
       "deadlineAt": "2026-12-05T06:32:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-england-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
@@ -283,8 +566,25 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-england-1796453719311-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. England results: degraded service. First confirmed issue: 2026-12-05T06:55:19.311Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 29 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
       "issue": {
         "number": 196,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/196"
@@ -297,10 +597,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
       "deadlineAt": "2026-12-05T06:25:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-external-demand-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
@@ -326,42 +626,28 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
-        }
-      ],
-      "issue": {
-        "number": 187,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/187"
-      }
-    },
-    {
-      "id": "feed-mls-1796452857680",
-      "componentId": "feed-mls",
-      "title": "MLS results: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-05T06:27:00.000Z",
-      "stage": "investigating",
-      "updates": [
+        },
         {
-          "id": "feed-mls-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:40:57.680Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "id": "feed-external-demand-1796452857680-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
           "source": "monitor",
           "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-05T06:40:08.000Z",
-            "confirmedStatus": "degraded"
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
           }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. External league requests: degraded service. First confirmed issue: 2026-12-05T06:40:57.680Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 43 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
       "issue": {
-        "number": 188,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/188"
+        "number": 187,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/187"
       }
     },
     {
@@ -371,10 +657,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
       "deadlineAt": "2026-12-05T06:21:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-germany-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
@@ -400,8 +686,25 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-germany-1796452857680-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Germany results: degraded service. First confirmed issue: 2026-12-05T06:40:57.680Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 43 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
       "issue": {
         "number": 189,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/189"
@@ -414,10 +717,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-05T07:24:11.557Z",
+      "resolvedAt": "2026-12-05T07:24:11.557Z",
       "deadlineAt": "2026-12-05T06:23:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-france-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
@@ -443,131 +746,28 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-05T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-france-1796452857680-monitor-2026-12-05T07:24:11.557Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:24:11.557Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T07:20:09.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. France results: degraded service. First confirmed issue: 2026-12-05T06:40:57.680Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:24:11.557Z. Confirmed incident duration: 43 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:24:11.557Z"
+      },
       "issue": {
         "number": 190,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/190"
-      }
-    },
-    {
-      "id": "feed-results-1796452857680",
-      "componentId": "feed-results",
-      "title": "Match results & schedules: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T07:10:42.680Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-05T06:32:00.000Z",
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "feed-results-1796452857680-monitor-2026-12-05T06:40:57.680Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:40:57.680Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-05T06:40:08.000Z",
-            "confirmedStatus": "degraded"
-          }
-        }
-      ],
-      "issue": {
-        "number": 191,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/191"
-      }
-    },
-    {
-      "id": "assistant-1796452000820",
-      "componentId": "assistant",
-      "title": "AI assistant: availability issue",
-      "status": "major_outage",
-      "reasonCode": "assistant_storage_unavailable",
-      "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T07:19:23.940Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "assistant-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:26:40.820Z",
-          "message": "Two fresh observations confirmed major outage: AI conversation storage unavailable.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "assistant_storage_unavailable",
-            "observedAt": "2026-12-05T06:25:57.157Z",
-            "confirmedStatus": "major_outage"
-          }
-        }
-      ],
-      "issue": {
-        "number": 183,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/183"
-      }
-    },
-    {
-      "id": "predictions-1796452000820",
-      "componentId": "predictions",
-      "title": "Predictions configuration: availability issue",
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T07:19:23.940Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "predictions-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:26:40.820Z",
-          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "http_error",
-            "observedAt": "2026-12-05T06:25:57.645Z",
-            "confirmedStatus": "major_outage"
-          }
-        }
-      ],
-      "issue": {
-        "number": 184,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/184"
-      }
-    },
-    {
-      "id": "soccer-nationals-1796452000820",
-      "componentId": "soccer-nationals",
-      "title": "Soccer Nationals league site: availability issue",
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T07:19:23.940Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "soccer-nationals-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-05T06:26:40.820Z",
-          "message": "2 of the latest 4 availability checks failed: Unexpected HTTP response. Failures are intermittent; the issue stays open until six consecutive checks pass.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "http_error",
-            "observedAt": "2026-12-05T06:26:40.820Z"
-          }
-        }
-      ],
-      "issue": {
-        "number": 185,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/185"
       }
     },
     {

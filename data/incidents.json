@@ -163,9 +163,9 @@
       "status": "major_outage",
       "reasonCode": "assistant_storage_unavailable",
       "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T07:30:18.231Z",
-      "resolvedAt": null,
-      "stage": "investigating",
+      "updatedAt": "2026-12-05T07:34:49.522Z",
+      "resolvedAt": "2026-12-05T07:34:49.522Z",
+      "stage": "resolved",
       "updates": [
         {
           "id": "assistant-1796452000820-monitor-2026-12-05T06:26:40.820Z-investigating",
@@ -179,8 +179,25 @@
             "observedAt": "2026-12-05T06:25:57.157Z",
             "confirmedStatus": "major_outage"
           }
+        },
+        {
+          "id": "assistant-1796452000820-monitor-2026-12-05T07:34:49.522Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-05T07:34:49.522Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-05T07:34:18.477Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. AI assistant: availability issue. First confirmed issue: 2026-12-05T06:26:40.820Z. Recovery confirmed by two fresh successful observations: 2026-12-05T07:34:49.522Z. Confirmed incident duration: 68 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-05T07:34:49.522Z"
+      },
       "issue": {
         "number": 183,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/183"

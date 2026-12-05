@@ -8,10 +8,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:24:11.557Z",
-      "updatedAt": "2026-12-05T10:13:25.290Z",
+      "updatedAt": "2026-12-05T10:24:33.676Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T07:00:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "player-ratings-import-1796455451557-monitor-2026-12-05T07:24:11.557Z-investigating",
@@ -24,6 +24,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-05T07:20:09.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "player-ratings-import-1796455451557-monitor-2026-12-05T10:24:33.676Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T10:24:33.676Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T10:20:08.000Z"
           }
         }
       ],
@@ -39,10 +51,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T07:01:56.004Z",
-      "updatedAt": "2026-12-05T10:13:25.290Z",
+      "updatedAt": "2026-12-05T10:24:33.676Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:40:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-reconcile-nations-1796454116004-monitor-2026-12-05T07:01:56.004Z-investigating",
@@ -55,6 +67,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-05T07:00:08.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-reconcile-nations-1796454116004-monitor-2026-12-05T10:24:33.676Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T10:24:33.676Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T10:20:08.000Z"
           }
         }
       ],
@@ -70,10 +94,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:55:19.311Z",
-      "updatedAt": "2026-12-05T10:13:25.290Z",
+      "updatedAt": "2026-12-05T10:24:33.676Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:35:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-reconcile-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
@@ -86,6 +110,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-05T06:50:08.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-reconcile-1796453719311-monitor-2026-12-05T10:24:33.676Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-05T10:24:33.676Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-05T10:20:08.000Z"
           }
         }
       ],

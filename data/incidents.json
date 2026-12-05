@@ -2,13 +2,168 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "feed-reconcile-1796453719311",
+      "componentId": "feed-reconcile",
+      "title": "League reconciliation: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:35:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-reconcile-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 192,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/192"
+      }
+    },
+    {
+      "id": "feed-nations-league-1796453719311",
+      "componentId": "feed-nations-league",
+      "title": "Nations League results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:33:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-nations-league-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 193,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/193"
+      }
+    },
+    {
+      "id": "feed-ligamx-apertura-1796453719311",
+      "componentId": "feed-ligamx-apertura",
+      "title": "Liga MX Apertura: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:29:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-ligamx-apertura-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 194,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/194"
+      }
+    },
+    {
+      "id": "feed-spain-1796453719311",
+      "componentId": "feed-spain",
+      "title": "Spain results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:30:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-spain-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 195,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/195"
+      }
+    },
+    {
+      "id": "feed-england-1796453719311",
+      "componentId": "feed-england",
+      "title": "England results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-05T06:55:19.311Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T06:32:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-england-1796453719311-monitor-2026-12-05T06:55:19.311Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-05T06:55:19.311Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-05T06:50:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 196,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/196"
+      }
+    },
+    {
       "id": "feed-external-demand-1796452857680",
       "componentId": "feed-external-demand",
       "title": "External league requests: degraded service",
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:25:00.000Z",
       "stage": "investigating",
@@ -39,7 +194,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:27:00.000Z",
       "stage": "investigating",
@@ -70,7 +225,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:21:00.000Z",
       "stage": "investigating",
@@ -101,7 +256,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:23:00.000Z",
       "stage": "investigating",
@@ -132,7 +287,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-05T06:40:57.680Z",
-      "updatedAt": "2026-12-05T06:40:57.680Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-05T06:32:00.000Z",
       "stage": "investigating",
@@ -193,7 +348,7 @@
       "status": "major_outage",
       "reasonCode": "assistant_storage_unavailable",
       "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T06:49:37.120Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -223,7 +378,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T06:49:37.120Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -253,7 +408,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-05T06:26:40.820Z",
-      "updatedAt": "2026-12-05T06:49:37.120Z",
+      "updatedAt": "2026-12-05T06:55:19.311Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [

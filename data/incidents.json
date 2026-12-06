@@ -2,6 +2,37 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "scraper-pesmaster-1796537520841",
+      "componentId": "scraper-pesmaster",
+      "title": "PES Master player data: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-06T06:12:00.841Z",
+      "updatedAt": "2026-12-06T06:12:00.841Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-05T22:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "scraper-pesmaster-1796537520841-monitor-2026-12-06T06:12:00.841Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-06T06:12:00.841Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-06T06:10:09.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 201,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/201"
+      }
+    },
+    {
       "id": "player-ratings-import-1796455451557",
       "componentId": "player-ratings-import",
       "title": "Player ratings import: degraded service",

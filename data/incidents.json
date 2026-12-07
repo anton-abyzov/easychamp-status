@@ -8,10 +8,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-06T06:12:00.841Z",
-      "updatedAt": "2026-12-06T22:01:02.466Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-07T03:36:10.806Z",
+      "resolvedAt": "2026-12-07T03:36:10.806Z",
       "deadlineAt": "2026-12-05T22:00:00.000Z",
-      "stage": "investigating",
+      "stage": "resolved",
       "updates": [
         {
           "id": "scraper-pesmaster-1796537520841-monitor-2026-12-06T06:12:00.841Z-investigating",
@@ -37,8 +37,25 @@
             "reasonCode": "in_progress",
             "observedAt": "2026-12-06T22:00:07.000Z"
           }
+        },
+        {
+          "id": "scraper-pesmaster-1796537520841-monitor-2026-12-07T03:36:10.806Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-07T03:36:10.806Z",
+          "message": "A scheduled run completed successfully after the failure. Destination freshness is still unverified.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "verification_unavailable",
+            "observedAt": "2026-12-07T03:30:07.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. PES Master player data: degraded service. First confirmed issue: 2026-12-06T06:12:00.841Z. Recovery confirmed by a successful scheduled run after the failure: 2026-12-07T03:36:10.806Z. Confirmed incident duration: 1284 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-07T03:36:10.806Z"
+      },
       "issue": {
         "number": 201,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/201"

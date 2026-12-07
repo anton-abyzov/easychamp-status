@@ -3,40 +3,6 @@
   "suspects": {},
   "events": [
     {
-      "at": "2026-11-23T22:07:51.569Z",
-      "probe": "coach-http",
-      "component": "coach",
-      "runner": {
-        "status": "major_outage",
-        "reasonCode": "timeout"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-23T22:06:43.302Z"
-      },
-      "cluster": true,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-11-23T22:07:41.542Z",
-      "probe": "sim-http",
-      "component": "sim",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-23T22:06:43.945Z"
-      },
-      "cluster": true,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
       "at": "2026-11-23T22:07:52.290Z",
       "probe": "watch-http",
       "component": "watch",

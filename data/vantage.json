@@ -3,57 +3,6 @@
   "suspects": {},
   "events": [
     {
-      "at": "2026-11-23T22:07:52.290Z",
-      "probe": "watch-http",
-      "component": "watch",
-      "runner": {
-        "status": "major_outage",
-        "reasonCode": "timeout"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-23T22:06:43.749Z"
-      },
-      "cluster": true,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-11-23T22:08:00.327Z",
-      "probe": "snap-http",
-      "component": "snap",
-      "runner": {
-        "status": "major_outage",
-        "reasonCode": "timeout"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-23T22:06:43.945Z"
-      },
-      "cluster": true,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-11-23T22:08:03.468Z",
-      "probe": "soccer-nationals-http",
-      "component": "soccer-nationals",
-      "runner": {
-        "status": "major_outage",
-        "reasonCode": "timeout"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-11-23T22:06:45.013Z"
-      },
-      "cluster": true,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
       "at": "2026-11-24T17:46:21.582Z",
       "probe": "predictions-http",
       "component": "predictions",

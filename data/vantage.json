@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "soccer-nationals-http": {
+      "at": [
+        "2026-12-08T21:06:51.709Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-30T19:50:02.331Z",
@@ -337,6 +344,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-07T17:12:44.470Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-08T21:06:51.709Z",
+      "probe": "soccer-nationals-http",
+      "component": "soccer-nationals",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-08T21:06:44.585Z"
       },
       "cluster": false,
       "runs": 1,

@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "club-http": {
+      "at": [
+        "2026-12-08T22:01:38.449Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-30T19:50:02.331Z",
@@ -354,6 +361,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-08T21:06:44.585Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-08T22:01:38.449Z",
+      "probe": "club-http",
+      "component": "club-sites",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "timeout"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-08T22:00:42.477Z"
       },
       "cluster": false,
       "runs": 1,

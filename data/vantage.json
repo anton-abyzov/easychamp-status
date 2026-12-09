@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "watch-http": {
+      "at": [
+        "2026-12-09T20:11:16.299Z"
+      ],
+      "runs": 1
+    },
+    "snap-http": {
+      "at": [
+        "2026-12-09T20:11:11.831Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-11-30T19:50:02.331Z",
@@ -371,6 +384,40 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-08T22:00:42.477Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-09T20:11:16.299Z",
+      "probe": "watch-http",
+      "component": "watch",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-09T20:10:42.400Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-09T20:11:11.831Z",
+      "probe": "snap-http",
+      "component": "snap",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-09T20:10:42.420Z"
       },
       "cluster": false,
       "runs": 1,

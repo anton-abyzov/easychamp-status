@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "destination_stale",
       "openedAt": "2026-12-11T02:10:39.324Z",
-      "updatedAt": "2026-12-11T06:34:02.214Z",
+      "updatedAt": "2026-12-11T06:43:44.698Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-11T22:00:00.000Z",
       "stage": "investigating",
@@ -24,6 +24,18 @@
             "reasonCode": "destination_stale",
             "observedAt": "2026-12-11T02:10:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "scraper-pesmaster-1796955039324-monitor-2026-12-11T06:43:44.698Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-11T06:43:44.698Z",
+          "message": "Latest evidence is unknown: Destination freshness unverified. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "verification_unavailable",
+            "observedAt": "2026-12-11T06:40:05.000Z"
           }
         }
       ],

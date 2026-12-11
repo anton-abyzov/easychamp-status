@@ -2,6 +2,37 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "scraper-pesmaster-1796955039324",
+      "componentId": "scraper-pesmaster",
+      "title": "PES Master player data: degraded service",
+      "status": "degraded",
+      "reasonCode": "destination_stale",
+      "openedAt": "2026-12-11T02:10:39.324Z",
+      "updatedAt": "2026-12-11T02:10:39.324Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-11T22:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "scraper-pesmaster-1796955039324-monitor-2026-12-11T02:10:39.324Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-11T02:10:39.324Z",
+          "message": "Two fresh observations confirmed needs attention: Persisted destination data is stale.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "destination_stale",
+            "observedAt": "2026-12-11T02:10:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 202,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/202"
+      }
+    },
+    {
       "id": "scraper-pesmaster-1796537520841",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",

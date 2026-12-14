@@ -8,10 +8,10 @@
       "status": "degraded",
       "reasonCode": "destination_stale",
       "openedAt": "2026-12-11T02:10:39.324Z",
-      "updatedAt": "2026-12-14T01:22:37.395Z",
+      "updatedAt": "2026-12-14T07:01:07.860Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-11T22:00:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "scraper-pesmaster-1796955039324-monitor-2026-12-11T02:10:39.324Z-investigating",
@@ -84,6 +84,18 @@
             "status": "unknown",
             "reasonCode": "verification_unavailable",
             "observedAt": "2026-12-14T01:20:09.000Z"
+          }
+        },
+        {
+          "id": "scraper-pesmaster-1796955039324-monitor-2026-12-14T07:01:07.860Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-14T07:01:07.860Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-14T07:00:08.000Z"
           }
         }
       ],

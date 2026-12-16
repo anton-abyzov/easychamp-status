@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "suspects": {
+    "soccer-nationals-http": {
+      "at": [
+        "2026-12-16T07:34:43.142Z",
+        "2026-12-16T08:01:07.563Z"
+      ],
+      "runs": 2
+    },
     "watch-http": {
       "at": [
         "2026-12-16T07:34:42.695Z"
@@ -16,12 +23,6 @@
     "signin-http": {
       "at": [
         "2026-12-16T07:34:42.916Z"
-      ],
-      "runs": 1
-    },
-    "soccer-nationals-http": {
-      "at": [
-        "2026-12-16T07:34:43.142Z"
       ],
       "runs": 1
     },
@@ -610,6 +611,23 @@
       },
       "cluster": true,
       "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-16T08:01:07.563Z",
+      "probe": "soccer-nationals-http",
+      "component": "soccer-nationals",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T08:00:45.510Z"
+      },
+      "cluster": false,
+      "runs": 2,
       "outcome": "suspect"
     }
   ]

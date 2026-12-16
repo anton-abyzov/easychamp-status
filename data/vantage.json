@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "suspects": {
+    "soccer-nationals-http": {
+      "at": [
+        "2026-12-16T18:24:43.287Z",
+        "2026-12-16T18:34:13.042Z"
+      ],
+      "runs": 2
+    },
     "watch-http": {
       "at": [
         "2026-12-16T18:24:33.896Z"
@@ -10,12 +17,6 @@
     "snap-http": {
       "at": [
         "2026-12-16T18:24:33.745Z"
-      ],
-      "runs": 1
-    },
-    "soccer-nationals-http": {
-      "at": [
-        "2026-12-16T18:24:43.287Z"
       ],
       "runs": 1
     }
@@ -597,6 +598,23 @@
       },
       "cluster": false,
       "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-16T18:34:13.042Z",
+      "probe": "soccer-nationals-http",
+      "component": "soccer-nationals",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:34:42.580Z"
+      },
+      "cluster": false,
+      "runs": 2,
       "outcome": "suspect"
     }
   ]

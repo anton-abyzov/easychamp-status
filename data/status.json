@@ -1,77 +1,93 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:18:57.570Z",
+  "generatedAt": "2026-12-16T18:24:45.314Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:26.771Z",
-      "edge": "LAX",
-      "responseMs": 412,
+      "observedAt": "2026-12-16T18:24:29.750Z",
+      "edge": "STL",
+      "responseMs": 1282,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:26.862Z",
-      "edge": "LAX",
-      "responseMs": 505,
+      "observedAt": "2026-12-16T18:24:28.749Z",
+      "edge": "CMH",
+      "responseMs": 282,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:26.711Z",
-      "edge": "LAX",
-      "responseMs": 352,
+      "observedAt": "2026-12-16T18:24:28.885Z",
+      "edge": "CMH",
+      "responseMs": 417,
       "httpStatus": 200
     },
     "club-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.266Z",
-      "edge": "LAX",
-      "responseMs": 495,
+      "observedAt": "2026-12-16T18:24:29.074Z",
+      "edge": "CMH",
+      "responseMs": 188,
       "httpStatus": 200
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.168Z",
-      "edge": "LAX",
-      "responseMs": 534,
+      "observedAt": "2026-12-16T18:24:30.233Z",
+      "edge": "STL",
+      "responseMs": 1538,
       "httpStatus": 200
     },
     "snap-http": {
-      "status": "operational",
-      "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.420Z",
-      "edge": "LAX",
-      "responseMs": 558,
-      "httpStatus": 200
+      "status": "unknown",
+      "reasonCode": "probe_path_suspect",
+      "observedAt": "2026-12-16T18:24:33.745Z",
+      "edge": "STL",
+      "suspectOf": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.212Z"
+      },
+      "cluster": false
     },
     "watch-http": {
-      "status": "operational",
-      "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.304Z",
-      "edge": "LAX",
-      "responseMs": 594,
-      "httpStatus": 200
+      "status": "unknown",
+      "reasonCode": "probe_path_suspect",
+      "observedAt": "2026-12-16T18:24:33.896Z",
+      "edge": "STL",
+      "suspectOf": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.328Z"
+      },
+      "cluster": false
     },
     "predictions-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.385Z",
-      "edge": "LAX",
-      "responseMs": 118,
+      "observedAt": "2026-12-16T18:24:30.307Z",
+      "edge": "CMH",
+      "responseMs": 73,
       "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:27.533Z",
-      "edge": "LAX",
-      "responseMs": 365,
+      "observedAt": "2026-12-16T18:24:31.395Z",
+      "edge": "STL",
+      "responseMs": 1645,
       "httpStatus": 200
     },
     "home-render": {
@@ -117,12 +133,20 @@
       "lcpMs": 364
     },
     "soccer-nationals-http": {
-      "status": "operational",
-      "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:28.062Z",
-      "edge": "LAX",
-      "responseMs": 757,
-      "httpStatus": 200
+      "status": "unknown",
+      "reasonCode": "probe_path_suspect",
+      "observedAt": "2026-12-16T18:24:43.287Z",
+      "edge": "STL",
+      "suspectOf": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.805Z"
+      },
+      "cluster": false
     },
     "soccer-nationals-render": {
       "status": "operational",
@@ -133,8 +157,8 @@
     "assistant-health": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:18:26.575Z",
-      "responseMs": 297,
+      "observedAt": "2026-12-16T18:24:28.670Z",
+      "responseMs": 249,
       "httpStatus": 200
     },
     "edge-mia": {
@@ -152,14 +176,14 @@
     "edge-atl": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-16T18:15:00.000Z",
-      "windowStart": "2026-12-16T18:10:00.000Z",
-      "windowEnd": "2026-12-16T18:15:00.000Z",
-      "requests": 212,
+      "observedAt": "2026-12-16T18:21:00.000Z",
+      "windowStart": "2026-12-16T18:15:00.000Z",
+      "windowEnd": "2026-12-16T18:21:00.000Z",
+      "requests": 269,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-16T18:15:00.000Z"
+      "measuredUntil": "2026-12-16T18:21:00.000Z"
     }
   },
   "freshness": {
@@ -168,7 +192,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -188,7 +212,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T01:35:32.000Z",
       "lastDestinationVerifiedAt": "2026-12-16T06:00:03.000Z",
       "nextDueAt": "2026-12-16T22:00:00.000Z",
@@ -208,7 +232,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -228,7 +252,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -248,7 +272,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -268,18 +292,18 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T17:57:27.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:06:29.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:12:00.000Z",
-      "lastAttemptAt": "2026-12-16T17:57:00.000Z",
+      "nextDueAt": "2026-12-16T18:21:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:06:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 3600,
       "lastAttemptOutcome": "succeeded",
       "destinationVerification": "unavailable",
       "lastAttemptDeadlineSeconds": null,
       "suspended": false,
-      "schedule": "12,27,42,57 * * * *",
+      "schedule": "6,21,36,51 * * * *",
       "timeZone": "Etc/UTC",
       "metrics": null
     },
@@ -288,7 +312,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "destination_validation",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T06:00:06.000Z",
       "lastDestinationVerifiedAt": "2026-12-16T06:00:06.000Z",
       "nextDueAt": "2026-12-17T06:00:00.000Z",
@@ -308,11 +332,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:02:29.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:17:23.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:17:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:02:00.000Z",
+      "nextDueAt": "2026-12-16T18:32:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:17:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -328,11 +352,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:00:29.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:15:23.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:15:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:00:00.000Z",
+      "nextDueAt": "2026-12-16T18:30:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:15:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -348,7 +372,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T18:08:27.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-16T18:23:00.000Z",
@@ -368,7 +392,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T18:06:29.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-16T18:21:00.000Z",
@@ -388,11 +412,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:04:24.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:19:29.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:19:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:04:00.000Z",
+      "nextDueAt": "2026-12-16T18:34:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:19:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -408,11 +432,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T17:57:27.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:12:32.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:12:00.000Z",
-      "lastAttemptAt": "2026-12-16T17:57:00.000Z",
+      "nextDueAt": "2026-12-16T18:27:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:12:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -425,19 +449,19 @@
     },
     "feed-ucl": {
       "id": "feed-ucl",
-      "status": "unknown",
-      "reasonCode": "in_progress",
+      "status": "operational",
+      "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T17:55:23.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:10:28.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:10:00.000Z",
+      "nextDueAt": "2026-12-16T18:25:00.000Z",
       "lastAttemptAt": "2026-12-16T18:10:00.000Z",
-      "lastAttemptStartedAt": "2026-12-16T18:10:00.000Z",
+      "lastAttemptStartedAt": null,
       "graceSeconds": 900,
-      "lastAttemptOutcome": "running",
+      "lastAttemptOutcome": "succeeded",
       "destinationVerification": "unavailable",
-      "lastAttemptDeadlineSeconds": 780,
+      "lastAttemptDeadlineSeconds": null,
       "suspended": false,
       "schedule": "10,25,40,55 * * * *",
       "timeZone": "Etc/UTC",
@@ -448,11 +472,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T17:59:21.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:14:21.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:14:00.000Z",
-      "lastAttemptAt": "2026-12-16T17:59:00.000Z",
+      "nextDueAt": "2026-12-16T18:29:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:14:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -468,11 +492,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:01:25.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:16:20.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:16:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:01:00.000Z",
+      "nextDueAt": "2026-12-16T18:31:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:16:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -488,11 +512,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:03:30.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:18:27.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:18:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:03:00.000Z",
+      "nextDueAt": "2026-12-16T18:33:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:18:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 900,
       "lastAttemptOutcome": "succeeded",
@@ -508,7 +532,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T17:17:12.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-16T19:17:00.000Z",
@@ -528,7 +552,7 @@
       "status": "unknown",
       "reasonCode": "inactive",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -548,7 +572,7 @@
       "status": "unknown",
       "reasonCode": "inactive",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -568,7 +592,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T18:03:18.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-16T19:00:00.000Z",
@@ -588,11 +612,11 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
-      "lastCompletedSuccessAt": "2026-12-16T18:05:04.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
+      "lastCompletedSuccessAt": "2026-12-16T18:15:05.000Z",
       "lastDestinationVerifiedAt": null,
-      "nextDueAt": "2026-12-16T18:15:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:05:00.000Z",
+      "nextDueAt": "2026-12-16T18:25:00.000Z",
+      "lastAttemptAt": "2026-12-16T18:15:00.000Z",
       "lastAttemptStartedAt": null,
       "graceSeconds": 1620,
       "lastAttemptOutcome": "succeeded",
@@ -605,19 +629,19 @@
     },
     "feed-upsl-demand": {
       "id": "feed-upsl-demand",
-      "status": "operational",
-      "reasonCode": "verified",
+      "status": "unknown",
+      "reasonCode": "in_progress",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T18:10:07.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-16T18:20:00.000Z",
-      "lastAttemptAt": "2026-12-16T18:10:00.000Z",
-      "lastAttemptStartedAt": null,
+      "lastAttemptAt": "2026-12-16T18:20:00.000Z",
+      "lastAttemptStartedAt": "2026-12-16T18:20:00.000Z",
       "graceSeconds": 660,
-      "lastAttemptOutcome": "succeeded",
+      "lastAttemptOutcome": "running",
       "destinationVerification": "unavailable",
-      "lastAttemptDeadlineSeconds": null,
+      "lastAttemptDeadlineSeconds": 540,
       "suspended": false,
       "schedule": "*/10 * * * *",
       "timeZone": "America/New_York",
@@ -628,7 +652,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T06:36:27.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-17T06:35:00.000Z",
@@ -648,7 +672,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T06:40:30.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-17T06:40:00.000Z",
@@ -668,7 +692,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -688,7 +712,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": "2026-12-16T07:01:23.000Z",
       "lastDestinationVerifiedAt": null,
       "nextDueAt": "2026-12-17T07:00:00.000Z",
@@ -708,7 +732,7 @@
       "status": "unknown",
       "reasonCode": "verification_unavailable",
       "measurementKind": "scheduled_run",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -728,7 +752,7 @@
       "status": "operational",
       "reasonCode": "verified",
       "measurementKind": "cluster_resources",
-      "observedAt": "2026-12-16T18:10:09.000Z",
+      "observedAt": "2026-12-16T18:20:06.000Z",
       "lastCompletedSuccessAt": null,
       "lastDestinationVerifiedAt": null,
       "nextDueAt": null,
@@ -742,10 +766,10 @@
       "schedule": null,
       "timeZone": null,
       "metrics": {
-        "sampleAt": "2026-12-16T18:10:09.000Z",
-        "cpuUtilizationPct": 25.6,
-        "memoryUtilizationPct": 43.3,
-        "diskUtilizationPct": 81.9,
+        "sampleAt": "2026-12-16T18:20:06.000Z",
+        "cpuUtilizationPct": 27.8,
+        "memoryUtilizationPct": 46.1,
+        "diskUtilizationPct": 82.5,
         "nodesReady": 3,
         "nodesTotal": 3,
         "coverage": [
@@ -846,7 +870,7 @@
         }
       },
       "bad": 0,
-      "good": 30,
+      "good": 0,
       "recent": [
         [
           "operational",
@@ -922,7 +946,7 @@
         }
       },
       "bad": 0,
-      "good": 24,
+      "good": 0,
       "recent": [
         [
           "operational",
@@ -951,12 +975,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-16T18:18:27.533Z",
+          "observedAt": "2026-12-16T18:24:31.395Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 129,
+      "good": 130,
       "recent": [
         [
           "operational",
@@ -1067,12 +1091,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-16T18:18:27.385Z",
+          "observedAt": "2026-12-16T18:24:30.307Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 3314,
+      "good": 3315,
       "recent": [
         [
           "operational",
@@ -1117,12 +1141,12 @@
     "feed-results": {
       "evidence": {
         "feed-results": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 128,
+      "good": 129,
       "recent": [
         [
           "operational",
@@ -1144,7 +1168,7 @@
     "scraper-sofifa": {
       "evidence": {
         "scraper-sofifa": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1158,12 +1182,12 @@
     "scraper-pesmaster": {
       "evidence": {
         "scraper-pesmaster": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 74,
+      "good": 75,
       "recent": [
         [
           "operational",
@@ -1185,7 +1209,7 @@
     "scraper-fbref": {
       "evidence": {
         "scraper-fbref": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1199,7 +1223,7 @@
     "scraper-fifaindex": {
       "evidence": {
         "scraper-fifaindex": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1213,7 +1237,7 @@
     "scraper-news": {
       "evidence": {
         "scraper-news": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1227,12 +1251,12 @@
     "player-catalogue-validation": {
       "evidence": {
         "player-catalogue-validation": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 356,
+      "good": 357,
       "recent": [
         [
           "operational",
@@ -1263,7 +1287,7 @@
         }
       },
       "bad": 0,
-      "good": 67,
+      "good": 0,
       "recent": [
         [
           "operational",
@@ -1292,12 +1316,12 @@
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-16T18:18:26.575Z",
+          "observedAt": "2026-12-16T18:24:28.670Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 870,
+      "good": 871,
       "recent": [
         [
           "operational",
@@ -1326,12 +1350,12 @@
     "feed-england": {
       "evidence": {
         "feed-england": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1647,
+      "good": 1648,
       "recent": [
         [
           "operational",
@@ -1353,359 +1377,7 @@
     "feed-spain": {
       "evidence": {
         "feed-spain": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-france": {
-      "evidence": {
-        "feed-france": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1647,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-germany": {
-      "evidence": {
-        "feed-germany": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1647,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-italy": {
-      "evidence": {
-        "feed-italy": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1647,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-mls": {
-      "evidence": {
-        "feed-mls": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1646,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-ucl": {
-      "evidence": {
-        "feed-ucl": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "unknown"
-        }
-      },
-      "bad": 0,
-      "good": 0,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-ligamx-apertura": {
-      "evidence": {
-        "feed-ligamx-apertura": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1646,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-ligamx-clausura": {
-      "evidence": {
-        "feed-ligamx-clausura": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1877,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-nations-league": {
-      "evidence": {
-        "feed-nations-league": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1647,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-upsl": {
-      "evidence": {
-        "feed-upsl": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 318,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-ussl": {
-      "evidence": {
-        "feed-ussl": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "unknown"
-        }
-      },
-      "bad": 0,
-      "good": 0,
-      "recent": [],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-world-cup": {
-      "evidence": {
-        "feed-world-cup": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "unknown"
-        }
-      },
-      "bad": 0,
-      "good": 0,
-      "recent": [],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-external-sync": {
-      "evidence": {
-        "feed-external-sync": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 1,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-external-demand": {
-      "evidence": {
-        "feed-external-demand": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
-          "status": "operational"
-        }
-      },
-      "bad": 0,
-      "good": 131,
-      "recent": [
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ],
-        [
-          "operational",
-          "verified"
-        ]
-      ],
-      "confirmedStatus": null,
-      "failedAttemptAt": null,
-      "failureUndated": false
-    },
-    "feed-upsl-demand": {
-      "evidence": {
-        "feed-upsl-demand": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
@@ -1729,15 +1401,367 @@
       "failedAttemptAt": null,
       "failureUndated": false
     },
-    "feed-reconcile": {
+    "feed-france": {
       "evidence": {
-        "feed-reconcile": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+        "feed-france": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1628,
+      "good": 1648,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-germany": {
+      "evidence": {
+        "feed-germany": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1648,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-italy": {
+      "evidence": {
+        "feed-italy": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1648,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-mls": {
+      "evidence": {
+        "feed-mls": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1647,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-ucl": {
+      "evidence": {
+        "feed-ucl": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-ligamx-apertura": {
+      "evidence": {
+        "feed-ligamx-apertura": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1647,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-ligamx-clausura": {
+      "evidence": {
+        "feed-ligamx-clausura": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1878,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-nations-league": {
+      "evidence": {
+        "feed-nations-league": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1648,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-upsl": {
+      "evidence": {
+        "feed-upsl": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 319,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-ussl": {
+      "evidence": {
+        "feed-ussl": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "unknown"
+        }
+      },
+      "bad": 0,
+      "good": 0,
+      "recent": [],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-world-cup": {
+      "evidence": {
+        "feed-world-cup": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "unknown"
+        }
+      },
+      "bad": 0,
+      "good": 0,
+      "recent": [],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-external-sync": {
+      "evidence": {
+        "feed-external-sync": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 2,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-external-demand": {
+      "evidence": {
+        "feed-external-demand": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 132,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-upsl-demand": {
+      "evidence": {
+        "feed-upsl-demand": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "unknown"
+        }
+      },
+      "bad": 0,
+      "good": 0,
+      "recent": [
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ],
+        [
+          "operational",
+          "verified"
+        ]
+      ],
+      "confirmedStatus": null,
+      "failedAttemptAt": null,
+      "failureUndated": false
+    },
+    "feed-reconcile": {
+      "evidence": {
+        "feed-reconcile": {
+          "observedAt": "2026-12-16T18:20:06.000Z",
+          "status": "operational"
+        }
+      },
+      "bad": 0,
+      "good": 1629,
       "recent": [
         [
           "operational",
@@ -1759,12 +1783,12 @@
     "feed-reconcile-nations": {
       "evidence": {
         "feed-reconcile-nations": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 69,
+      "good": 70,
       "recent": [
         [
           "operational",
@@ -1786,7 +1810,7 @@
     "player-ratings-scrape": {
       "evidence": {
         "player-ratings-scrape": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1813,12 +1837,12 @@
     "player-ratings-import": {
       "evidence": {
         "player-ratings-import": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 67,
+      "good": 68,
       "recent": [
         [
           "operational",
@@ -1840,7 +1864,7 @@
     "news-seo-refresh": {
       "evidence": {
         "news-seo-refresh": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "unknown"
         }
       },
@@ -1867,12 +1891,12 @@
     "cluster-resources": {
       "evidence": {
         "cluster-resources": {
-          "observedAt": "2026-12-16T18:10:09.000Z",
+          "observedAt": "2026-12-16T18:20:06.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 350,
+      "good": 351,
       "recent": [
         [
           "operational",
@@ -1921,12 +1945,12 @@
     "access-atlanta": {
       "evidence": {
         "edge-atl": {
-          "observedAt": "2026-12-16T18:15:00.000Z",
+          "observedAt": "2026-12-16T18:21:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2000,
+      "good": 2001,
       "recent": [
         [
           "operational",

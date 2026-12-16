@@ -1,6 +1,25 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "watch-http": {
+      "at": [
+        "2026-12-16T18:24:33.896Z"
+      ],
+      "runs": 1
+    },
+    "snap-http": {
+      "at": [
+        "2026-12-16T18:24:33.745Z"
+      ],
+      "runs": 1
+    },
+    "soccer-nationals-http": {
+      "at": [
+        "2026-12-16T18:24:43.287Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-12-02T20:06:56.900Z",
@@ -524,6 +543,57 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-16T12:48:43.805Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-16T18:24:33.896Z",
+      "probe": "watch-http",
+      "component": "watch",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.328Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-16T18:24:33.745Z",
+      "probe": "snap-http",
+      "component": "snap",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.212Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-16T18:24:43.287Z",
+      "probe": "soccer-nationals-http",
+      "component": "soccer-nationals",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-16T18:24:42.805Z"
       },
       "cluster": false,
       "runs": 1,

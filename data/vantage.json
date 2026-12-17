@@ -1,6 +1,31 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "home-render": {
+      "at": [
+        "2026-12-17T16:01:01.726Z"
+      ],
+      "runs": 1
+    },
+    "console-render": {
+      "at": [
+        "2026-12-17T16:01:05.392Z"
+      ],
+      "runs": 1
+    },
+    "club-render": {
+      "at": [
+        "2026-12-17T16:01:35.160Z"
+      ],
+      "runs": 1
+    },
+    "snap-render": {
+      "at": [
+        "2026-12-17T16:01:52.385Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-12-04T05:34:26.098Z",
@@ -544,6 +569,74 @@
       },
       "cluster": false,
       "runs": 2,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-17T16:01:01.726Z",
+      "probe": "home-render",
+      "component": "home",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_incomplete"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-17T16:00:42.105Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-17T16:01:05.392Z",
+      "probe": "console-render",
+      "component": "console",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-17T16:00:42.012Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-17T16:01:35.160Z",
+      "probe": "club-render",
+      "component": "club-sites",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-17T16:00:42.348Z"
+      },
+      "cluster": true,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-17T16:01:52.385Z",
+      "probe": "snap-render",
+      "component": "snap",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "rendering_slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-17T16:00:42.216Z"
+      },
+      "cluster": true,
+      "runs": 1,
       "outcome": "suspect"
     }
   ]

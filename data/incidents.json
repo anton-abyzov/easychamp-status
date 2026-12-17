@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "rendering_incomplete",
       "openedAt": "2026-12-17T15:34:34.041Z",
-      "updatedAt": "2026-12-17T15:48:30.225Z",
+      "updatedAt": "2026-12-17T16:01:53.011Z",
       "resolvedAt": null,
       "stage": "monitoring",
       "updates": [
@@ -35,6 +35,18 @@
             "status": "operational",
             "reasonCode": "ok",
             "observedAt": "2026-12-17T15:48:00.045Z"
+          }
+        },
+        {
+          "id": "home-1797521674041-monitor-2026-12-17T16:01:53.011Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-17T16:01:53.011Z",
+          "message": "Latest evidence is unknown: Only the status runner failed; the second vantage reached the service. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "probe_path_suspect",
+            "observedAt": "2026-12-17T16:00:51.451Z"
           }
         }
       ],

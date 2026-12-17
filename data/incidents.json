@@ -8,9 +8,9 @@
       "status": "degraded",
       "reasonCode": "rendering_incomplete",
       "openedAt": "2026-12-17T15:34:34.041Z",
-      "updatedAt": "2026-12-17T15:34:34.041Z",
+      "updatedAt": "2026-12-17T15:48:30.225Z",
       "resolvedAt": null,
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "home-1797521674041-monitor-2026-12-17T15:34:34.041Z-investigating",
@@ -23,6 +23,18 @@
             "reasonCode": "rendering_incomplete",
             "observedAt": "2026-12-17T15:33:56.835Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "home-1797521674041-monitor-2026-12-17T15:48:30.225Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-17T15:48:30.225Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-17T15:48:00.045Z"
           }
         }
       ],

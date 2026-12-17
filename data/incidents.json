@@ -8,9 +8,9 @@
       "status": "degraded",
       "reasonCode": "rendering_incomplete",
       "openedAt": "2026-12-17T15:34:34.041Z",
-      "updatedAt": "2026-12-17T16:08:29.073Z",
-      "resolvedAt": null,
-      "stage": "monitoring",
+      "updatedAt": "2026-12-17T16:19:00.263Z",
+      "resolvedAt": "2026-12-17T16:19:00.263Z",
+      "stage": "resolved",
       "updates": [
         {
           "id": "home-1797521674041-monitor-2026-12-17T15:34:34.041Z-investigating",
@@ -60,8 +60,25 @@
             "reasonCode": "ok",
             "observedAt": "2026-12-17T16:07:58.328Z"
           }
+        },
+        {
+          "id": "home-1797521674041-monitor-2026-12-17T16:19:00.263Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-17T16:19:00.263Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-17T16:18:27.036Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. EasyChamp home: degraded service. First confirmed issue: 2026-12-17T15:34:34.041Z. Recovery confirmed by two fresh successful observations: 2026-12-17T16:19:00.263Z. Confirmed incident duration: 44 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-17T16:19:00.263Z"
+      },
       "issue": {
         "number": 203,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/203"

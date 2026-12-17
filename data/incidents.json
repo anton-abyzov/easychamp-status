@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "home-1797521674041",
+      "componentId": "home",
+      "title": "EasyChamp home: degraded service",
+      "status": "degraded",
+      "reasonCode": "rendering_incomplete",
+      "openedAt": "2026-12-17T15:34:34.041Z",
+      "updatedAt": "2026-12-17T15:34:34.041Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "home-1797521674041-monitor-2026-12-17T15:34:34.041Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-17T15:34:34.041Z",
+          "message": "Two fresh observations confirmed needs attention: Visible images did not finish loading.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "rendering_incomplete",
+            "observedAt": "2026-12-17T15:33:56.835Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 203,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/203"
+      }
+    },
+    {
       "id": "scraper-pesmaster-1796955039324",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",

@@ -2,13 +2,106 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "feed-germany-1797808126576",
+      "componentId": "feed-germany",
+      "title": "Germany results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-20T23:08:46.576Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-20T22:36:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-germany-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T23:08:46.576Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-20T23:00:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 209,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/209"
+      }
+    },
+    {
+      "id": "feed-france-1797808126576",
+      "componentId": "feed-france",
+      "title": "France results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-20T23:08:46.576Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-20T22:38:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-france-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T23:08:46.576Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-20T23:00:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 210,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/210"
+      }
+    },
+    {
+      "id": "feed-results-1797808126576",
+      "componentId": "feed-results",
+      "title": "Match results & schedules: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-20T23:08:46.576Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-20T22:47:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-results-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T23:08:46.576Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-20T23:00:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 211,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/211"
+      }
+    },
+    {
       "id": "assistant-1797806978498",
       "componentId": "assistant",
       "title": "AI assistant: availability issue",
       "status": "major_outage",
       "reasonCode": "assistant_storage_unavailable",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -38,7 +131,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -68,7 +161,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -98,7 +191,7 @@
       "status": "degraded",
       "reasonCode": "slow",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -128,7 +221,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T23:08:46.576Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",

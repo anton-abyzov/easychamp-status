@@ -2,13 +2,133 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "assistant-1797806978498",
+      "componentId": "assistant",
+      "title": "AI assistant: availability issue",
+      "status": "major_outage",
+      "reasonCode": "assistant_storage_unavailable",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "assistant-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: AI conversation storage unavailable.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "assistant_storage_unavailable",
+            "observedAt": "2026-12-20T22:48:52.818Z",
+            "confirmedStatus": "major_outage"
+          }
+        }
+      ],
+      "issue": {
+        "number": 205,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/205"
+      }
+    },
+    {
+      "id": "predictions-1797806978498",
+      "componentId": "predictions",
+      "title": "Predictions configuration: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "predictions-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-20T22:48:53.739Z",
+            "confirmedStatus": "major_outage"
+          }
+        }
+      ],
+      "issue": {
+        "number": 206,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/206"
+      }
+    },
+    {
+      "id": "soccer-nationals-1797806978498",
+      "componentId": "soccer-nationals",
+      "title": "Soccer Nationals league site: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "soccer-nationals-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-20T22:48:59.228Z",
+            "confirmedStatus": "major_outage"
+          }
+        }
+      ],
+      "issue": {
+        "number": 207,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/207"
+      }
+    },
+    {
+      "id": "watch-1797806978498",
+      "componentId": "watch",
+      "title": "Watch entry page: degraded performance",
+      "status": "degraded",
+      "reasonCode": "slow",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-20T22:49:38.498Z",
+      "resolvedAt": null,
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "watch-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed needs attention: Response slower than target.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "slow",
+            "observedAt": "2026-12-20T22:48:56.389Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 208,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/208"
+      }
+    },
+    {
       "id": "scraper-pesmaster-1797805500779",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-20T22:31:47.812Z",
+      "updatedAt": "2026-12-20T22:49:38.498Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",

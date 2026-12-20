@@ -1,75 +1,75 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:34:20.989Z",
+  "generatedAt": "2026-12-20T15:40:07.544Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.742Z",
+      "observedAt": "2026-12-20T15:40:03.901Z",
       "edge": "IAD",
-      "responseMs": 94,
+      "responseMs": 113,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.766Z",
+      "observedAt": "2026-12-20T15:40:04.005Z",
       "edge": "IAD",
-      "responseMs": 118,
+      "responseMs": 219,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.740Z",
+      "observedAt": "2026-12-20T15:40:03.905Z",
       "edge": "IAD",
-      "responseMs": 91,
+      "responseMs": 117,
       "httpStatus": 200
     },
     "club-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.859Z",
+      "observedAt": "2026-12-20T15:40:04.123Z",
       "edge": "IAD",
-      "responseMs": 117,
+      "responseMs": 118,
       "httpStatus": 200
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:53.131Z",
+      "observedAt": "2026-12-20T15:40:04.144Z",
       "edge": "IAD",
-      "responseMs": 410,
+      "responseMs": 243,
       "httpStatus": 200
     },
     "snap-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.816Z",
+      "observedAt": "2026-12-20T15:40:04.202Z",
       "edge": "IAD",
-      "responseMs": 50,
+      "responseMs": 89,
       "httpStatus": 200
     },
     "watch-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:53.002Z",
+      "observedAt": "2026-12-20T15:40:04.261Z",
       "edge": "IAD",
-      "responseMs": 263,
+      "responseMs": 356,
       "httpStatus": 200
     },
     "predictions-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.893Z",
+      "observedAt": "2026-12-20T15:40:04.172Z",
       "edge": "IAD",
-      "responseMs": 34,
+      "responseMs": 28,
       "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:52.868Z",
+      "observedAt": "2026-12-20T15:40:04.175Z",
       "edge": "IAD",
       "responseMs": 52,
       "httpStatus": 200
@@ -119,9 +119,9 @@
     "soccer-nationals-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:53.169Z",
+      "observedAt": "2026-12-20T15:40:04.687Z",
       "edge": "IAD",
-      "responseMs": 301,
+      "responseMs": 516,
       "httpStatus": 200
     },
     "soccer-nationals-render": {
@@ -133,33 +133,33 @@
     "assistant-health": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:33:43.131Z",
-      "responseMs": 94,
+      "observedAt": "2026-12-20T15:40:04.107Z",
+      "responseMs": 362,
       "httpStatus": 200
     },
     "edge-mia": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:29:00.000Z",
-      "windowStart": "2026-12-20T15:22:00.000Z",
-      "windowEnd": "2026-12-20T15:29:00.000Z",
-      "requests": 81,
+      "observedAt": "2026-12-20T15:37:00.000Z",
+      "windowStart": "2026-12-20T15:29:00.000Z",
+      "windowEnd": "2026-12-20T15:37:00.000Z",
+      "requests": 60,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-20T15:29:00.000Z"
+      "measuredUntil": "2026-12-20T15:37:00.000Z"
     },
     "edge-atl": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-20T15:29:00.000Z",
-      "windowStart": "2026-12-20T15:22:00.000Z",
-      "windowEnd": "2026-12-20T15:29:00.000Z",
-      "requests": 110,
+      "observedAt": "2026-12-20T15:37:00.000Z",
+      "windowStart": "2026-12-20T15:29:00.000Z",
+      "windowEnd": "2026-12-20T15:37:00.000Z",
+      "requests": 165,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-20T15:29:00.000Z"
+      "measuredUntil": "2026-12-20T15:37:00.000Z"
     }
   },
   "freshness": {
@@ -951,12 +951,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-20T15:33:52.868Z",
+          "observedAt": "2026-12-20T15:40:04.175Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1248,
+      "good": 1249,
       "recent": [
         [
           "operational",
@@ -1067,12 +1067,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-20T15:33:52.893Z",
+          "observedAt": "2026-12-20T15:40:04.172Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1043,
+      "good": 1044,
       "recent": [
         [
           "operational",
@@ -1292,12 +1292,12 @@
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-20T15:33:43.131Z",
+          "observedAt": "2026-12-20T15:40:04.107Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 862,
+      "good": 863,
       "recent": [
         [
           "operational",
@@ -1894,12 +1894,12 @@
     "access-miami": {
       "evidence": {
         "edge-mia": {
-          "observedAt": "2026-12-20T15:29:00.000Z",
+          "observedAt": "2026-12-20T15:37:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 476,
+      "good": 477,
       "recent": [
         [
           "operational",
@@ -1921,12 +1921,12 @@
     "access-atlanta": {
       "evidence": {
         "edge-atl": {
-          "observedAt": "2026-12-20T15:29:00.000Z",
+          "observedAt": "2026-12-20T15:37:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 2794,
+      "good": 2795,
       "recent": [
         [
           "operational",

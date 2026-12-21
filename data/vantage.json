@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "watch-http": {
+      "at": [
+        "2026-12-21T02:09:48.064Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-12-07T17:13:26.885Z",
@@ -560,6 +567,23 @@
         "observedAt": "2026-12-18T21:18:42.938Z"
       },
       "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-21T02:09:48.064Z",
+      "probe": "watch-http",
+      "component": "watch",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-21T02:08:46.163Z"
+      },
+      "cluster": true,
       "runs": 1,
       "outcome": "suspect"
     }

@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-21T03:23:22.597Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-21T03:00:00.000Z",
       "stage": "investigating",
@@ -39,7 +39,7 @@
       "status": "major_outage",
       "reasonCode": "timeout",
       "openedAt": "2026-12-21T00:08:39.809Z",
-      "updatedAt": "2026-12-21T06:06:32.865Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -68,7 +68,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:31:44.040Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T23:17:00.000Z",
       "stage": "investigating",
@@ -228,7 +228,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:45:00.000Z",
       "stage": "investigating",
@@ -259,7 +259,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T05:40:28.715Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:48:00.000Z",
       "stage": "investigating",
@@ -302,7 +302,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:46:00.000Z",
       "stage": "investigating",
@@ -376,7 +376,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:42:00.000Z",
       "stage": "investigating",
@@ -407,7 +407,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T05:40:28.715Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:49:00.000Z",
       "stage": "investigating",
@@ -450,7 +450,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:13:43.506Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:47:00.000Z",
       "stage": "investigating",
@@ -481,10 +481,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:08:46.576Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:36:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-germany-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
@@ -497,6 +497,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-20T23:00:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-germany-1797808126576-monitor-2026-12-21T06:12:08.308Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-21T06:12:08.308Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-21T06:10:08.000Z"
           }
         }
       ],
@@ -512,10 +524,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:08:46.576Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:38:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-france-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
@@ -528,6 +540,18 @@
             "reasonCode": "run_failed",
             "observedAt": "2026-12-20T23:00:06.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-france-1797808126576-monitor-2026-12-21T06:12:08.308Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-21T06:12:08.308Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-21T06:10:08.000Z"
           }
         }
       ],
@@ -543,7 +567,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:08:46.576Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:47:00.000Z",
       "stage": "investigating",
@@ -574,7 +598,7 @@
       "status": "major_outage",
       "reasonCode": "assistant_storage_unavailable",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:06:32.865Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -604,7 +628,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:06:32.865Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -634,7 +658,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:06:32.865Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -706,7 +730,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:12:08.308Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",

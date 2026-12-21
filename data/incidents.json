@@ -236,96 +236,6 @@
       }
     },
     {
-      "id": "assistant-1797806978498",
-      "componentId": "assistant",
-      "title": "AI assistant: availability issue",
-      "status": "major_outage",
-      "reasonCode": "assistant_storage_unavailable",
-      "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:34:18.379Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "assistant-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-20T22:49:38.498Z",
-          "message": "Two fresh observations confirmed major outage: AI conversation storage unavailable.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "assistant_storage_unavailable",
-            "observedAt": "2026-12-20T22:48:52.818Z",
-            "confirmedStatus": "major_outage"
-          }
-        }
-      ],
-      "issue": {
-        "number": 205,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/205"
-      }
-    },
-    {
-      "id": "predictions-1797806978498",
-      "componentId": "predictions",
-      "title": "Predictions configuration: availability issue",
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:34:18.379Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "predictions-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-20T22:49:38.498Z",
-          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "http_error",
-            "observedAt": "2026-12-20T22:48:53.739Z",
-            "confirmedStatus": "major_outage"
-          }
-        }
-      ],
-      "issue": {
-        "number": 206,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/206"
-      }
-    },
-    {
-      "id": "soccer-nationals-1797806978498",
-      "componentId": "soccer-nationals",
-      "title": "Soccer Nationals league site: availability issue",
-      "status": "major_outage",
-      "reasonCode": "http_error",
-      "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:34:18.379Z",
-      "resolvedAt": null,
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "soccer-nationals-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-20T22:49:38.498Z",
-          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
-          "source": "monitor",
-          "evidence": {
-            "status": "major_outage",
-            "reasonCode": "http_error",
-            "observedAt": "2026-12-20T22:48:59.228Z",
-            "confirmedStatus": "major_outage"
-          }
-        }
-      ],
-      "issue": {
-        "number": 207,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/207"
-      }
-    },
-    {
       "id": "scraper-pesmaster-1797805500779",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",
@@ -354,6 +264,147 @@
       "issue": {
         "number": 204,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
+      }
+    },
+    {
+      "id": "assistant-1797806978498",
+      "componentId": "assistant",
+      "title": "AI assistant: availability issue",
+      "status": "major_outage",
+      "reasonCode": "assistant_storage_unavailable",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-21T06:38:20.303Z",
+      "resolvedAt": "2026-12-21T06:38:20.303Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "assistant-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: AI conversation storage unavailable.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "assistant_storage_unavailable",
+            "observedAt": "2026-12-20T22:48:52.818Z",
+            "confirmedStatus": "major_outage"
+          }
+        },
+        {
+          "id": "assistant-1797806978498-monitor-2026-12-21T06:38:20.303Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-21T06:38:20.303Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-21T06:37:47.670Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. AI assistant: availability issue. First confirmed issue: 2026-12-20T22:49:38.498Z. Recovery confirmed by two fresh successful observations: 2026-12-21T06:38:20.303Z. Confirmed incident duration: 469 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-21T06:38:20.303Z"
+      },
+      "issue": {
+        "number": 205,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/205"
+      }
+    },
+    {
+      "id": "predictions-1797806978498",
+      "componentId": "predictions",
+      "title": "Predictions configuration: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-21T06:38:20.303Z",
+      "resolvedAt": "2026-12-21T06:38:20.303Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "predictions-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-20T22:48:53.739Z",
+            "confirmedStatus": "major_outage"
+          }
+        },
+        {
+          "id": "predictions-1797806978498-monitor-2026-12-21T06:38:20.303Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-21T06:38:20.303Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-21T06:37:48.443Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Predictions configuration: availability issue. First confirmed issue: 2026-12-20T22:49:38.498Z. Recovery confirmed by two fresh successful observations: 2026-12-21T06:38:20.303Z. Confirmed incident duration: 469 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-21T06:38:20.303Z"
+      },
+      "issue": {
+        "number": 206,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/206"
+      }
+    },
+    {
+      "id": "soccer-nationals-1797806978498",
+      "componentId": "soccer-nationals",
+      "title": "Soccer Nationals league site: availability issue",
+      "status": "major_outage",
+      "reasonCode": "http_error",
+      "openedAt": "2026-12-20T22:49:38.498Z",
+      "updatedAt": "2026-12-21T06:38:20.303Z",
+      "resolvedAt": "2026-12-21T06:38:20.303Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "soccer-nationals-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:49:38.498Z",
+          "message": "Two fresh observations confirmed major outage: Unexpected HTTP response.",
+          "source": "monitor",
+          "evidence": {
+            "status": "major_outage",
+            "reasonCode": "http_error",
+            "observedAt": "2026-12-20T22:48:59.228Z",
+            "confirmedStatus": "major_outage"
+          }
+        },
+        {
+          "id": "soccer-nationals-1797806978498-monitor-2026-12-21T06:38:20.303Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-21T06:38:20.303Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-21T06:37:49.811Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Soccer Nationals league site: availability issue. First confirmed issue: 2026-12-20T22:49:38.498Z. Recovery confirmed by two fresh successful observations: 2026-12-21T06:38:20.303Z. Confirmed incident duration: 469 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-21T06:38:20.303Z"
+      },
+      "issue": {
+        "number": 207,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/207"
       }
     },
     {

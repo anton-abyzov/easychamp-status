@@ -39,7 +39,7 @@
       "status": "major_outage",
       "reasonCode": "timeout",
       "openedAt": "2026-12-21T00:08:39.809Z",
-      "updatedAt": "2026-12-21T06:12:08.308Z",
+      "updatedAt": "2026-12-21T06:15:48.036Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -598,7 +598,7 @@
       "status": "major_outage",
       "reasonCode": "assistant_storage_unavailable",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:12:08.308Z",
+      "updatedAt": "2026-12-21T06:15:48.036Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -628,7 +628,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:12:08.308Z",
+      "updatedAt": "2026-12-21T06:15:48.036Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -658,7 +658,7 @@
       "status": "major_outage",
       "reasonCode": "http_error",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:12:08.308Z",
+      "updatedAt": "2026-12-21T06:15:48.036Z",
       "resolvedAt": null,
       "stage": "investigating",
       "updates": [
@@ -688,9 +688,9 @@
       "status": "degraded",
       "reasonCode": "slow",
       "openedAt": "2026-12-20T22:49:38.498Z",
-      "updatedAt": "2026-12-21T06:02:12.872Z",
+      "updatedAt": "2026-12-21T06:15:48.036Z",
       "resolvedAt": null,
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "watch-1797806978498-monitor-2026-12-20T22:49:38.498Z-investigating",
@@ -715,6 +715,18 @@
             "status": "unknown",
             "reasonCode": "probe_path_suspect",
             "observedAt": "2026-12-21T02:09:48.064Z"
+          }
+        },
+        {
+          "id": "watch-1797806978498-monitor-2026-12-21T06:15:48.036Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-21T06:15:48.036Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "ok",
+            "observedAt": "2026-12-21T06:15:17.928Z"
           }
         }
       ],

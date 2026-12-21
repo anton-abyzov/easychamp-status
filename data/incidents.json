@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-21T06:21:19.459Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
+      "updatedAt": "2026-12-21T07:20:48.079Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-21T06:00:00.000Z",
       "stage": "investigating",
@@ -39,7 +39,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-21T03:23:22.597Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
+      "updatedAt": "2026-12-21T07:20:48.079Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-21T03:00:00.000Z",
       "stage": "investigating",
@@ -70,10 +70,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:31:44.040Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
+      "updatedAt": "2026-12-21T07:20:48.079Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T23:17:00.000Z",
-      "stage": "investigating",
+      "stage": "monitoring",
       "updates": [
         {
           "id": "feed-upsl-1797809504040-monitor-2026-12-20T23:31:44.040Z-investigating",
@@ -87,11 +87,97 @@
             "observedAt": "2026-12-20T23:30:07.000Z",
             "confirmedStatus": "degraded"
           }
+        },
+        {
+          "id": "feed-upsl-1797809504040-monitor-2026-12-21T07:20:48.079Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-21T07:20:48.079Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-21T07:20:08.000Z"
+          }
         }
       ],
       "issue": {
         "number": 221,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/221"
+      }
+    },
+    {
+      "id": "feed-results-1797808126576",
+      "componentId": "feed-results",
+      "title": "Match results & schedules: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-20T23:08:46.576Z",
+      "updatedAt": "2026-12-21T07:20:48.079Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-20T22:47:00.000Z",
+      "stage": "monitoring",
+      "updates": [
+        {
+          "id": "feed-results-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T23:08:46.576Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-20T23:00:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-results-1797808126576-monitor-2026-12-21T07:20:48.079Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-21T07:20:48.079Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-21T07:20:08.000Z"
+          }
+        }
+      ],
+      "issue": {
+        "number": 211,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/211"
+      }
+    },
+    {
+      "id": "scraper-pesmaster-1797805500779",
+      "componentId": "scraper-pesmaster",
+      "title": "PES Master player data: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-20T22:25:00.779Z",
+      "updatedAt": "2026-12-21T07:20:48.079Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-20T22:00:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "scraper-pesmaster-1797805500779-monitor-2026-12-20T22:25:00.779Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-20T22:25:00.779Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-20T22:20:06.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 204,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
       }
     },
     {
@@ -101,10 +187,10 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T23:20:44.586Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
-      "resolvedAt": null,
+      "updatedAt": "2026-12-21T07:20:48.079Z",
+      "resolvedAt": "2026-12-21T07:20:48.079Z",
       "deadlineAt": "2026-12-20T23:00:00.000Z",
-      "stage": "monitoring",
+      "stage": "resolved",
       "updates": [
         {
           "id": "feed-external-sync-1797808844586-monitor-2026-12-20T23:20:44.586Z-investigating",
@@ -142,73 +228,28 @@
             "reasonCode": "verified",
             "observedAt": "2026-12-21T07:10:08.000Z"
           }
+        },
+        {
+          "id": "feed-external-sync-1797808844586-monitor-2026-12-21T07:20:48.079Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-21T07:20:48.079Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-21T07:20:08.000Z"
+          }
         }
       ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. External league sync: degraded service. First confirmed issue: 2026-12-20T23:20:44.586Z. Recovery confirmed by two fresh successful observations: 2026-12-21T07:20:48.079Z. Confirmed incident duration: 480 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-21T07:20:48.079Z"
+      },
       "issue": {
         "number": 219,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/219"
-      }
-    },
-    {
-      "id": "feed-results-1797808126576",
-      "componentId": "feed-results",
-      "title": "Match results & schedules: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-20T23:08:46.576Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-20T22:47:00.000Z",
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "feed-results-1797808126576-monitor-2026-12-20T23:08:46.576Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-20T23:08:46.576Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-20T23:00:06.000Z",
-            "confirmedStatus": "degraded"
-          }
-        }
-      ],
-      "issue": {
-        "number": 211,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/211"
-      }
-    },
-    {
-      "id": "scraper-pesmaster-1797805500779",
-      "componentId": "scraper-pesmaster",
-      "title": "PES Master player data: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-21T07:14:22.255Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-20T22:00:00.000Z",
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "scraper-pesmaster-1797805500779-monitor-2026-12-20T22:25:00.779Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-20T22:25:00.779Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-20T22:20:06.000Z",
-            "confirmedStatus": "degraded"
-          }
-        }
-      ],
-      "issue": {
-        "number": 204,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
       }
     },
     {

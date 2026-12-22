@@ -2,49 +2,6 @@
   "schemaVersion": 1,
   "incidents": [
     {
-      "id": "player-catalogue-validation-1797834079459",
-      "componentId": "player-catalogue-validation",
-      "title": "Player catalogue validation: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-21T06:21:19.459Z",
-      "updatedAt": "2026-12-22T06:01:16.056Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-21T06:00:00.000Z",
-      "stage": "monitoring",
-      "updates": [
-        {
-          "id": "player-catalogue-validation-1797834079459-monitor-2026-12-21T06:21:19.459Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-21T06:21:19.459Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-21T06:20:08.000Z",
-            "confirmedStatus": "degraded"
-          }
-        },
-        {
-          "id": "player-catalogue-validation-1797834079459-monitor-2026-12-22T06:01:16.056Z-monitoring",
-          "stage": "monitoring",
-          "at": "2026-12-22T06:01:16.056Z",
-          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
-          "source": "monitor",
-          "evidence": {
-            "status": "operational",
-            "reasonCode": "verified",
-            "observedAt": "2026-12-22T06:00:08.000Z"
-          }
-        }
-      ],
-      "issue": {
-        "number": 225,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/225"
-      }
-    },
-    {
       "id": "player-ratings-scrape-1797823402597",
       "componentId": "player-ratings-scrape",
       "title": "Player ratings scrape: degraded service",
@@ -94,7 +51,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-22T06:01:16.056Z",
+      "updatedAt": "2026-12-22T06:12:27.077Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",
@@ -128,6 +85,66 @@
       "issue": {
         "number": 204,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
+      }
+    },
+    {
+      "id": "player-catalogue-validation-1797834079459",
+      "componentId": "player-catalogue-validation",
+      "title": "Player catalogue validation: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-21T06:21:19.459Z",
+      "updatedAt": "2026-12-22T06:12:27.077Z",
+      "resolvedAt": "2026-12-22T06:12:27.077Z",
+      "deadlineAt": "2026-12-21T06:00:00.000Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "player-catalogue-validation-1797834079459-monitor-2026-12-21T06:21:19.459Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-21T06:21:19.459Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-21T06:20:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "player-catalogue-validation-1797834079459-monitor-2026-12-22T06:01:16.056Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-22T06:01:16.056Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-22T06:00:08.000Z"
+          }
+        },
+        {
+          "id": "player-catalogue-validation-1797834079459-monitor-2026-12-22T06:12:27.077Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-22T06:12:27.077Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-22T06:10:06.000Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. Player catalogue validation: degraded service. First confirmed issue: 2026-12-21T06:21:19.459Z. Recovery confirmed by two fresh successful observations: 2026-12-22T06:12:27.077Z. Confirmed incident duration: 1431 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-22T06:12:27.077Z"
+      },
+      "issue": {
+        "number": 225,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/225"
       }
     },
     {

@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "coach-http": {
+      "at": [
+        "2026-12-22T17:31:38.751Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-12-08T21:06:51.709Z",
@@ -626,6 +633,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-22T08:52:42.538Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-22T17:31:38.751Z",
+      "probe": "coach-http",
+      "component": "coach",
+      "runner": {
+        "status": "major_outage",
+        "reasonCode": "network_error"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-22T17:30:42.137Z"
       },
       "cluster": false,
       "runs": 1,

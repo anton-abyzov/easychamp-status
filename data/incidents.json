@@ -2,61 +2,6 @@
   "schemaVersion": 1,
   "incidents": [
     {
-      "id": "feed-external-sync-1797992537333",
-      "componentId": "feed-external-sync",
-      "title": "External league sync: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-23T02:22:17.333Z",
-      "updatedAt": "2026-12-23T03:13:48.087Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-23T02:00:00.000Z",
-      "stage": "monitoring",
-      "updates": [
-        {
-          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T02:22:17.333Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-23T02:22:17.333Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-23T02:20:08.000Z",
-            "confirmedStatus": "degraded"
-          }
-        },
-        {
-          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T03:00:17.580Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-23T03:00:17.580Z",
-          "message": "Latest evidence is unknown: Latest scheduled run is in progress. The incident remains open; recovery is unconfirmed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "unknown",
-            "reasonCode": "in_progress",
-            "observedAt": "2026-12-23T03:00:06.000Z"
-          }
-        },
-        {
-          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T03:13:48.087Z-monitoring",
-          "stage": "monitoring",
-          "at": "2026-12-23T03:13:48.087Z",
-          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
-          "source": "monitor",
-          "evidence": {
-            "status": "operational",
-            "reasonCode": "verified",
-            "observedAt": "2026-12-23T03:10:06.000Z"
-          }
-        }
-      ],
-      "issue": {
-        "number": 226,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/226"
-      }
-    },
-    {
       "id": "player-ratings-scrape-1797823402597",
       "componentId": "player-ratings-scrape",
       "title": "Player ratings scrape: degraded service",
@@ -106,7 +51,7 @@
       "status": "degraded",
       "reasonCode": "run_failed",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-23T03:13:48.087Z",
+      "updatedAt": "2026-12-23T03:20:27.094Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",
@@ -140,6 +85,78 @@
       "issue": {
         "number": 204,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
+      }
+    },
+    {
+      "id": "feed-external-sync-1797992537333",
+      "componentId": "feed-external-sync",
+      "title": "External league sync: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-23T02:22:17.333Z",
+      "updatedAt": "2026-12-23T03:20:27.094Z",
+      "resolvedAt": "2026-12-23T03:20:27.094Z",
+      "deadlineAt": "2026-12-23T02:00:00.000Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T02:22:17.333Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-23T02:22:17.333Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-23T02:20:08.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T03:00:17.580Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-23T03:00:17.580Z",
+          "message": "Latest evidence is unknown: Latest scheduled run is in progress. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "in_progress",
+            "observedAt": "2026-12-23T03:00:06.000Z"
+          }
+        },
+        {
+          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T03:13:48.087Z-monitoring",
+          "stage": "monitoring",
+          "at": "2026-12-23T03:13:48.087Z",
+          "message": "One fresh successful observation received. The incident remains open pending a second fresh successful observation.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-23T03:10:06.000Z"
+          }
+        },
+        {
+          "id": "feed-external-sync-1797992537333-monitor-2026-12-23T03:20:27.094Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-23T03:20:27.094Z",
+          "message": "Two fresh successful observations confirmed recovery.",
+          "source": "monitor",
+          "evidence": {
+            "status": "operational",
+            "reasonCode": "verified",
+            "observedAt": "2026-12-23T03:20:08.000Z"
+          }
+        }
+      ],
+      "postmortem": {
+        "state": "draft",
+        "summary": "Automated evidence-only draft. External league sync: degraded service. First confirmed issue: 2026-12-23T02:22:17.333Z. Recovery confirmed by two fresh successful observations: 2026-12-23T03:20:27.094Z. Confirmed incident duration: 58 minutes. Root cause, user impact, remediation and prevention require owner review; the monitor has not established them.",
+        "generatedAt": "2026-12-23T03:20:27.094Z"
+      },
+      "issue": {
+        "number": 226,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/226"
       }
     },
     {

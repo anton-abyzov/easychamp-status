@@ -1,77 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T03:21:59.523Z",
+  "generatedAt": "2026-12-23T03:25:44.083Z",
   "probes": {
     "console-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:29.871Z",
+      "observedAt": "2026-12-23T03:25:42.227Z",
       "edge": "IAD",
-      "responseMs": 102,
+      "responseMs": 106,
       "httpStatus": 200
     },
     "home-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:29.917Z",
+      "observedAt": "2026-12-23T03:25:42.269Z",
       "edge": "IAD",
-      "responseMs": 148,
+      "responseMs": 149,
       "httpStatus": 200
     },
     "coach-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:29.897Z",
+      "observedAt": "2026-12-23T03:25:42.240Z",
       "edge": "IAD",
-      "responseMs": 127,
+      "responseMs": 117,
       "httpStatus": 200
     },
     "club-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:29.998Z",
+      "observedAt": "2026-12-23T03:25:42.355Z",
       "edge": "IAD",
-      "responseMs": 101,
+      "responseMs": 86,
       "httpStatus": 200
     },
     "sim-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:30.218Z",
+      "observedAt": "2026-12-23T03:25:42.513Z",
       "edge": "IAD",
-      "responseMs": 374,
+      "responseMs": 285,
       "httpStatus": 200
     },
     "snap-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:29.973Z",
+      "observedAt": "2026-12-23T03:25:42.374Z",
       "edge": "IAD",
-      "responseMs": 56,
+      "responseMs": 75,
       "httpStatus": 200
     },
     "watch-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:30.217Z",
+      "observedAt": "2026-12-23T03:25:42.560Z",
       "edge": "IAD",
-      "responseMs": 346,
+      "responseMs": 320,
       "httpStatus": 200
     },
     "predictions-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:30.039Z",
+      "observedAt": "2026-12-23T03:25:42.419Z",
       "edge": "IAD",
-      "responseMs": 40,
+      "responseMs": 45,
       "httpStatus": 200
     },
     "signin-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:30.028Z",
+      "observedAt": "2026-12-23T03:25:42.402Z",
       "edge": "IAD",
-      "responseMs": 55,
+      "responseMs": 46,
       "httpStatus": 200
     },
     "home-render": {
@@ -119,9 +119,9 @@
     "soccer-nationals-http": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:30.406Z",
+      "observedAt": "2026-12-23T03:25:42.662Z",
       "edge": "IAD",
-      "responseMs": 378,
+      "responseMs": 260,
       "httpStatus": 200
     },
     "soccer-nationals-render": {
@@ -133,8 +133,8 @@
     "assistant-health": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:21:15.828Z",
-      "responseMs": 103,
+      "observedAt": "2026-12-23T03:25:42.296Z",
+      "responseMs": 216,
       "httpStatus": 200
     },
     "edge-mia": {
@@ -152,14 +152,14 @@
     "edge-atl": {
       "status": "operational",
       "reasonCode": "ok",
-      "observedAt": "2026-12-23T03:16:00.000Z",
-      "windowStart": "2026-12-23T03:10:00.000Z",
-      "windowEnd": "2026-12-23T03:16:00.000Z",
-      "requests": 88,
+      "observedAt": "2026-12-23T03:22:00.000Z",
+      "windowStart": "2026-12-23T03:16:00.000Z",
+      "windowEnd": "2026-12-23T03:22:00.000Z",
+      "requests": 100,
       "originErrors": 0,
       "errorMinutes": 0,
       "errorShare": 0,
-      "measuredUntil": "2026-12-23T03:16:00.000Z"
+      "measuredUntil": "2026-12-23T03:22:00.000Z"
     }
   },
   "freshness": {
@@ -951,12 +951,12 @@
     "signin": {
       "evidence": {
         "signin-http": {
-          "observedAt": "2026-12-23T03:21:30.028Z",
+          "observedAt": "2026-12-23T03:25:42.402Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 1967,
+      "good": 1968,
       "recent": [
         [
           "operational",
@@ -1067,12 +1067,12 @@
     "predictions": {
       "evidence": {
         "predictions-http": {
-          "observedAt": "2026-12-23T03:21:30.039Z",
+          "observedAt": "2026-12-23T03:25:42.419Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 547,
+      "good": 548,
       "recent": [
         [
           "operational",
@@ -1292,12 +1292,12 @@
     "assistant": {
       "evidence": {
         "assistant-health": {
-          "observedAt": "2026-12-23T03:21:15.828Z",
+          "observedAt": "2026-12-23T03:25:42.296Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 445,
+      "good": 446,
       "recent": [
         [
           "operational",
@@ -1921,12 +1921,12 @@
     "access-atlanta": {
       "evidence": {
         "edge-atl": {
-          "observedAt": "2026-12-23T03:16:00.000Z",
+          "observedAt": "2026-12-23T03:22:00.000Z",
           "status": "operational"
         }
       },
       "bad": 0,
-      "good": 3252,
+      "good": 3253,
       "recent": [
         [
           "operational",

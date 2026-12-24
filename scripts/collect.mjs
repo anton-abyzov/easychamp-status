@@ -7,8 +7,8 @@ import { publishHeartbeat } from './heartbeat.mjs';
 import { recordObservation, evidenceIdentity, availabilityState } from './observations.mjs';
 import { recordTimeline, serializeTimeline } from './timeline.mjs';
 import { recentChecks } from '../public/uptime.mjs';
-import { sanitizeFreshness } from './freshness-contract.mjs';
-import { advanceIncidents, seedConfirmedIncidents, incidentDocument } from './incidents.mjs';
+import { sanitizeFreshness, monitoredFreshness } from './freshness-contract.mjs';
+import { advanceIncidents, retireIncidents, seedConfirmedIncidents, incidentDocument } from './incidents.mjs';
 import { fetchWorkerDocument, reconcileVantages, nextVantageDocument } from './vantage.mjs';
 import { blockedRequestEvidence, initialRenderBlocked, blockedRequestCounts } from './render-coverage.mjs';
 
@@ -77,14 +77,13 @@ Object.assign(state.probes, vantage.probes);
 console.log(JSON.stringify({ vantage: vantage.summary }));
 
 const allowedFreshness = new Set(registry.components.filter(c => c.freshness).map(c => c.id));
-function validPayloadIdentity(components) { return new Set(components.map(c => c?.id)).size === allowedFreshness.size && components.every(c => c && allowedFreshness.has(c.id)); }
 try {
   const response = await fetch(registry.freshnessUrl, { signal: AbortSignal.timeout(12000), headers: { Accept: 'application/json' } });
   if (!response.ok) throw new Error('unavailable');
   const payload = JSON.parse(await boundedBody(response, 40000));
-  if (payload.schemaVersion !== 1 || !Array.isArray(payload.components) || payload.components.length !== allowedFreshness.size
-      || !validPayloadIdentity(payload.components)) throw new Error('invalid');
-  for (const raw of payload.components) {
+  const monitored = payload.schemaVersion === 1 && monitoredFreshness(payload.components, registry);
+  if (!monitored) throw new Error('invalid');
+  for (const raw of monitored) {
     const component = registry.components.find(c => c.id === raw.id);
     state.freshness[raw.id] = sanitizeFreshness(raw, component);
   }
@@ -120,6 +119,7 @@ for (const component of view.components) {
   const counts = history.days[day][component.id] ||= {};
   counts[component.status] = (counts[component.status] || 0) + 1;
 }
+retireIncidents(incidents, registry.retiredFreshness, state.generatedAt);
 const cutoff = Date.now() - 90 * 86400000;
 for (const date of Object.keys(history.days)) if (Date.parse(`${date}T00:00:00Z`) < cutoff) delete history.days[date];
 // Never evict an unresolved incident because newer incidents consumed a cap.

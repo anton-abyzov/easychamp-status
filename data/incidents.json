@@ -2,49 +2,6 @@
   "schemaVersion": 1,
   "incidents": [
     {
-      "id": "player-ratings-scrape-1797823402597",
-      "componentId": "player-ratings-scrape",
-      "title": "Player ratings scrape: degraded service",
-      "status": "degraded",
-      "reasonCode": "run_failed",
-      "openedAt": "2026-12-21T03:23:22.597Z",
-      "updatedAt": "2026-12-22T03:13:28.202Z",
-      "resolvedAt": null,
-      "deadlineAt": "2026-12-21T03:00:00.000Z",
-      "stage": "investigating",
-      "updates": [
-        {
-          "id": "player-ratings-scrape-1797823402597-monitor-2026-12-21T03:23:22.597Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-21T03:23:22.597Z",
-          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "degraded",
-            "reasonCode": "run_failed",
-            "observedAt": "2026-12-21T03:20:09.000Z",
-            "confirmedStatus": "degraded"
-          }
-        },
-        {
-          "id": "player-ratings-scrape-1797823402597-monitor-2026-12-22T03:13:28.202Z-investigating",
-          "stage": "investigating",
-          "at": "2026-12-22T03:13:28.202Z",
-          "message": "Latest evidence is unknown: Destination freshness unverified. The incident remains open; recovery is unconfirmed.",
-          "source": "monitor",
-          "evidence": {
-            "status": "unknown",
-            "reasonCode": "verification_unavailable",
-            "observedAt": "2026-12-22T03:10:09.000Z"
-          }
-        }
-      ],
-      "issue": {
-        "number": 224,
-        "url": "https://github.com/anton-abyzov/easychamp-status/issues/224"
-      }
-    },
-    {
       "id": "scraper-pesmaster-1797805500779",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",
@@ -85,6 +42,56 @@
       "issue": {
         "number": 204,
         "url": "https://github.com/anton-abyzov/easychamp-status/issues/204"
+      }
+    },
+    {
+      "id": "player-ratings-scrape-1797823402597",
+      "componentId": "player-ratings-scrape",
+      "title": "Player ratings scrape: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-21T03:23:22.597Z",
+      "updatedAt": "2026-12-24T05:47:13.372Z",
+      "resolvedAt": "2026-12-24T05:47:13.372Z",
+      "deadlineAt": "2026-12-21T03:00:00.000Z",
+      "stage": "resolved",
+      "updates": [
+        {
+          "id": "player-ratings-scrape-1797823402597-monitor-2026-12-21T03:23:22.597Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-21T03:23:22.597Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-21T03:20:09.000Z",
+            "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "player-ratings-scrape-1797823402597-monitor-2026-12-22T03:13:28.202Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-22T03:13:28.202Z",
+          "message": "Latest evidence is unknown: Destination freshness unverified. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "verification_unavailable",
+            "observedAt": "2026-12-22T03:10:09.000Z"
+          }
+        },
+        {
+          "id": "player-ratings-scrape-1797823402597-monitor-2026-12-24T05:47:13.372Z-resolved",
+          "stage": "resolved",
+          "at": "2026-12-24T05:47:13.372Z",
+          "message": "This job was retired and is no longer monitored. The incident is closed without a recovery.",
+          "source": "monitor"
+        }
+      ],
+      "issue": {
+        "number": 224,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/224"
       }
     },
     {

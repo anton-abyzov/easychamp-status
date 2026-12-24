@@ -36,8 +36,9 @@ export function recordTimeline(timeline, registry, state, view, now = Date.now()
   }
   const cutoff = nowSec - RETENTION_DAYS * 86400;
   for (const [id, series] of Object.entries(timeline.series)) {
-    if (!kinds[id]) { delete timeline.series[id]; continue; }
-    prune(series, cutoff, CAPS[kinds[id]]);
+    const kind = kinds[id] || (registry.retiredFreshness?.includes(id) ? 'freshness' : null);
+    if (!kind) { delete timeline.series[id]; continue; }
+    prune(series, cutoff, CAPS[kind]);
   }
   return { timeline, advanced };
 }

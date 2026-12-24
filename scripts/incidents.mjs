@@ -146,6 +146,15 @@ function advanceConsecutive(payload, component, observation, at, availability) {
     appendIncidentUpdate(open, { stage: open.stage, at, message: message('Fresh observations now confirm'), evidence: { ...evidence, confirmedStatus: status }, id: `${open.id}-monitor-${at}-severity` });
   }
 }
+// A job taken off the board can never report recovery, so its open incident closes without one.
+export const RETIRED_MESSAGE = 'This job was retired and is no longer monitored. The incident is closed without a recovery.';
+export function retireIncidents(payload, retired = [], at) {
+  for (const incident of payload.incidents) {
+    if (incident.resolvedAt || !retired.includes(incident.componentId)) continue;
+    incident.resolvedAt = at;
+    appendIncidentUpdate(incident, { stage: 'resolved', at, message: RETIRED_MESSAGE });
+  }
+}
 export function applyOwnerUpdate(payload, input, context) {
   const incidents = incidentDocument(payload).incidents;
   const incident = incidents.find(row => row.id === input.incidentId);

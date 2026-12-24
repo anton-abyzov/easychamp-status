@@ -46,3 +46,12 @@ export function sanitizeFreshness(raw, component, now = Date.now()) {
   }
   return safe;
 }
+
+// The relay keeps sending a retired job until its own list changes. Retired ids are dropped;
+// any other unknown, missing or repeated id still rejects the whole payload.
+export function monitoredFreshness(components, registry) {
+  if (!Array.isArray(components)) return null;
+  const allowed = new Set(registry.components.filter(c => c.freshness).map(c => c.id)), retired = new Set(registry.retiredFreshness || []);
+  const monitored = components.filter(c => !retired.has(c?.id));
+  return monitored.length === allowed.size && new Set(monitored.map(c => c?.id)).size === allowed.size && monitored.every(c => allowed.has(c?.id)) ? monitored : null;
+}

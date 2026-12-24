@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "title": "EasyChamp Status",
   "freshnessUrl": "https://scrapers.easychamp.com/api/public-status",
+  "retiredFreshness": ["player-ratings-scrape"],
   "groups": [
     {
       "id": "websites",
@@ -739,18 +740,6 @@
       "maxSuccessHours": 192,
       "maxGraceSeconds": 43200,
       "group": "results",
-      "freshness": true,
-      "coverage": "Scheduled-job execution and next due only; persisted destination data is not independently verified"
-    },
-    {
-      "id": "player-ratings-scrape",
-      "name": "Player ratings scrape",
-      "measurementKind": "scheduled_run",
-      "schedule": "0 3 * * 1",
-      "timeZone": "Etc/UTC",
-      "maxSuccessHours": 192,
-      "maxGraceSeconds": 43200,
-      "group": "player-data",
       "freshness": true,
       "coverage": "Scheduled-job execution and next due only; persisted destination data is not independently verified"
     },

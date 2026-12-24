@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 const registry = JSON.parse(await readFile('config/components.json', 'utf8'));
 assert.deepEqual(registry.groups.map(g => g.id), ['websites', 'regional', 'accounts', 'interactive', 'media', 'results', 'player-data', 'platform']);
-assert.equal(registry.components.length, 45);
+assert.equal(registry.components.length, 44);
 const ids = registry.components.map(c => c.id);
 assert.equal(new Set(ids).size, ids.length);
+assert(Array.isArray(registry.retiredFreshness) && registry.retiredFreshness.every(id => /^[a-z0-9-]+$/.test(id) && !ids.includes(id)));
 for (const c of registry.components) { if (c.freshness) assert(['destination_validation','scheduled_run','cluster_resources'].includes(c.measurementKind)); assert(registry.groups.some(g => g.id === c.group)); for (const id of c.probes || []) assert(registry.probes.some(p => p.id === id)); }
 for (const p of registry.probes) {
   if (p.type === 'edge') {

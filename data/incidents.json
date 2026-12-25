@@ -8,7 +8,7 @@
       "status": "degraded",
       "reasonCode": "destination_stale",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-25T21:53:34.792Z",
+      "updatedAt": "2026-12-25T22:05:55.265Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",
@@ -49,6 +49,18 @@
             "reasonCode": "destination_stale",
             "observedAt": "2026-12-25T06:00:07.000Z",
             "confirmedStatus": "degraded"
+          }
+        },
+        {
+          "id": "scraper-pesmaster-1797805500779-monitor-2026-12-25T22:05:55.265Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-25T22:05:55.265Z",
+          "message": "Latest evidence is unknown: Latest scheduled run is in progress. The incident remains open; recovery is unconfirmed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "unknown",
+            "reasonCode": "in_progress",
+            "observedAt": "2026-12-25T22:00:09.000Z"
           }
         }
       ],

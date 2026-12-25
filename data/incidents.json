@@ -6,9 +6,9 @@
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",
       "status": "degraded",
-      "reasonCode": "run_failed",
+      "reasonCode": "destination_stale",
       "openedAt": "2026-12-20T22:25:00.779Z",
-      "updatedAt": "2026-12-24T22:40:38.151Z",
+      "updatedAt": "2026-12-25T06:01:16.894Z",
       "resolvedAt": null,
       "deadlineAt": "2026-12-20T22:00:00.000Z",
       "stage": "investigating",
@@ -36,6 +36,19 @@
             "status": "unknown",
             "reasonCode": "in_progress",
             "observedAt": "2026-12-21T22:00:08.000Z"
+          }
+        },
+        {
+          "id": "scraper-pesmaster-1797805500779-monitor-2026-12-25T06:01:16.894Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-25T06:01:16.894Z",
+          "message": "Fresh observations continue to confirm needs attention: Persisted destination data is stale.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "destination_stale",
+            "observedAt": "2026-12-25T06:00:07.000Z",
+            "confirmedStatus": "degraded"
           }
         }
       ],

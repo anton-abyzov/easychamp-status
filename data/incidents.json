@@ -2,6 +2,99 @@
   "schemaVersion": 1,
   "incidents": [
     {
+      "id": "feed-germany-1798451608485",
+      "componentId": "feed-germany",
+      "title": "Germany results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-28T09:53:28.485Z",
+      "updatedAt": "2026-12-28T09:53:28.485Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-28T09:36:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-germany-1798451608485-monitor-2026-12-28T09:53:28.485Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-28T09:53:28.485Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-28T09:50:05.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 231,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/231"
+      }
+    },
+    {
+      "id": "feed-france-1798451608485",
+      "componentId": "feed-france",
+      "title": "France results: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-28T09:53:28.485Z",
+      "updatedAt": "2026-12-28T09:53:28.485Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-28T09:38:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-france-1798451608485-monitor-2026-12-28T09:53:28.485Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-28T09:53:28.485Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-28T09:50:05.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 232,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/232"
+      }
+    },
+    {
+      "id": "feed-results-1798451608485",
+      "componentId": "feed-results",
+      "title": "Match results & schedules: degraded service",
+      "status": "degraded",
+      "reasonCode": "run_failed",
+      "openedAt": "2026-12-28T09:53:28.485Z",
+      "updatedAt": "2026-12-28T09:53:28.485Z",
+      "resolvedAt": null,
+      "deadlineAt": "2026-12-28T09:38:00.000Z",
+      "stage": "investigating",
+      "updates": [
+        {
+          "id": "feed-results-1798451608485-monitor-2026-12-28T09:53:28.485Z-investigating",
+          "stage": "investigating",
+          "at": "2026-12-28T09:53:28.485Z",
+          "message": "Two fresh observations confirmed needs attention: Scheduled import failed.",
+          "source": "monitor",
+          "evidence": {
+            "status": "degraded",
+            "reasonCode": "run_failed",
+            "observedAt": "2026-12-28T09:50:05.000Z",
+            "confirmedStatus": "degraded"
+          }
+        }
+      ],
+      "issue": {
+        "number": 233,
+        "url": "https://github.com/anton-abyzov/easychamp-status/issues/233"
+      }
+    },
+    {
       "id": "scraper-pesmaster-1798410251749",
       "componentId": "scraper-pesmaster",
       "title": "PES Master player data: degraded service",

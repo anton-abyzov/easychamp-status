@@ -3,57 +3,6 @@
   "suspects": {},
   "events": [
     {
-      "at": "2026-12-16T18:24:33.896Z",
-      "probe": "watch-http",
-      "component": "watch",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-12-16T18:24:42.328Z"
-      },
-      "cluster": false,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-12-16T18:24:33.745Z",
-      "probe": "snap-http",
-      "component": "snap",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-12-16T18:24:42.212Z"
-      },
-      "cluster": false,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
-      "at": "2026-12-16T18:24:43.287Z",
-      "probe": "soccer-nationals-http",
-      "component": "soccer-nationals",
-      "runner": {
-        "status": "degraded",
-        "reasonCode": "slow"
-      },
-      "worker": {
-        "status": "operational",
-        "reasonCode": "ok",
-        "observedAt": "2026-12-16T18:24:42.805Z"
-      },
-      "cluster": false,
-      "runs": 1,
-      "outcome": "suspect"
-    },
-    {
       "at": "2026-12-16T18:34:13.042Z",
       "probe": "soccer-nationals-http",
       "component": "soccer-nationals",

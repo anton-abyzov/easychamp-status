@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
-  "suspects": {},
+  "suspects": {
+    "sim-http": {
+      "at": [
+        "2026-12-30T17:34:33.870Z"
+      ],
+      "runs": 1
+    }
+  },
   "events": [
     {
       "at": "2026-12-16T18:24:33.896Z",
@@ -337,6 +344,23 @@
         "status": "operational",
         "reasonCode": "ok",
         "observedAt": "2026-12-24T19:18:42.741Z"
+      },
+      "cluster": false,
+      "runs": 1,
+      "outcome": "suspect"
+    },
+    {
+      "at": "2026-12-30T17:34:33.870Z",
+      "probe": "sim-http",
+      "component": "sim",
+      "runner": {
+        "status": "degraded",
+        "reasonCode": "slow"
+      },
+      "worker": {
+        "status": "operational",
+        "reasonCode": "ok",
+        "observedAt": "2026-12-30T17:34:42.211Z"
       },
       "cluster": false,
       "runs": 1,
